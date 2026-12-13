@@ -1,0 +1,768 @@
+ExceptionID,Date,FundID,ExceptionType,Severity,ImpactCAD,OpenedAt,ResolvedAt,Owner,RootCause,Status
+EX00001,2026-01-02,F01,Missing trade,Low,"$4,079.08",2026-01-02 13:55,2026-01-02 15:49,Tom Becker,Manual input error,Resolved
+EX00002,2026-01-02,F05,Missing trade,Medium,"$21,688.91",2026-01-02 11:46,2026-01-02 16:17,Tom Becker,Manual input error,Resolved
+EX00003,2026-01-02,F06,Missing trade,Low,"$12,852.27",2026-01-02 11:00,2026-01-03 10:56,Tom Becker,Manual input error,Resolved
+EX00004,2026-01-05,F03,Corporate action not applied,High,"$185,548.60",2026-01-05 11:08,2026-01-06 19:53,,Corporate action not booked,Resolved
+EX00005,2026-01-05,F08,Missing trade,Medium,"$18,666.66",2026-01-05 14:50,2026-01-06 00:43,Tom Becker,Manual input error,Resolved
+EX00006,2026-01-05,F08,Stale price,Medium,"$28,200.46",2026-01-05 08:03,2026-01-05 11:50,Priya Shah,Vendor price feed late,Resolved
+EX00007,2026-01-06,F01,Cash break,Low,"$6,310.53",2026-01-06 09:11,2026-01-09 23:09,Grace Okafor,Custodian cash mismatch,Resolved
+EX00008,2026-01-06,F02,Cash break,Low,"$10,583.81",2026-01-06 12:45,2026-01-08 13:48,Ana Silva,Custodian cash mismatch,Resolved
+EX00009,2026-01-06,F05,Stale price,Medium,"$29,920.25",2026-01-06 10:23,2026-01-06 13:45,Ana Silva,Vendor price feed late,Resolved
+EX00010,2026-01-06,F08,Stale price,Medium,"$24,410.73",2026-01-06 08:45,2026-01-06 09:55,Tom Becker,Vendor price feed late,Resolved
+EX00011,2026-01-07,F07,Stale price,Medium,"$22,372.32",2026-01-07 09:00,2026-01-07 10:21,Ana Silva,Vendor price feed late,Resolved
+EX00012,2026-01-07,F08,Stale price,Medium,"$34,756.21",2026-01-07 08:49,2026-01-07 11:06,Marcus Lee,Vendor price feed late,Resolved
+EX00013,2026-01-07,F08,Corporate action not applied,Low,"$14,129.81",2026-01-07 12:55,2026-01-08 01:21,Ana Silva,Corporate action not booked,Resolved
+EX00014,2026-01-07,F08,Cash break,Low,"$11,807.02",2026-01-07 13:19,2026-01-11 10:58,Tom Becker,Custodian cash mismatch,Resolved
+EX00015,2026-01-08,F07,FX rate difference,Medium,"$28,309.61",2026-01-08 12:56,,Priya Shah,FX rate source difference,Open
+EX00016,2026-01-09,F01,Cash break,Low,"$5,576.23",2026-01-09 12:10,2026-01-11 00:23,Grace Okafor,Custodian cash mismatch,Resolved
+EX00017,2026-01-09,F07,Cash break,Low,"$14,214.57",2026-01-09 08:55,2026-01-10 02:32,Grace Okafor,Custodian cash mismatch,Resolved
+EX00018,2026-01-09,F07,Stale price,Low,"$5,714.08",2026-01-09 15:47,2026-01-09 16:56,Tom Becker,Vendor price feed late,Resolved
+EX00019,2026-01-12,F01,Corporate action not applied,Medium,"$51,300.82",2026-01-12 16:05,2026-01-13 19:18,Grace Okafor,Corporate action not booked,Resolved
+EX00020,2026-01-12,F05,FX rate difference,Medium,"$55,370.78",2026-01-12 15:35,2026-01-12 21:52,Grace Okafor,FX rate source difference,Resolved
+EX00021,2026-01-12,F05,Cash break,Medium,"$69,672.53",2026-01-12 11:10,2026-01-13 23:48,Priya Shah,Custodian cash mismatch,Resolved
+EX00022,2026-01-12,F08,Stale price,Low,"$6,130.79",2026-01-12 13:05,2026-01-12 14:19,Grace Okafor,Vendor price feed late,Resolved
+EX00023,2026-01-13,F01,Stale price,Medium,"$16,422.22",2026-01-13 08:07,2026-01-13 17:22,Grace Okafor,Vendor price feed late,Resolved
+EX00024,2026-01-13,F06,Missing trade,Low,"$10,808.98",2026-01-13 09:06,2026-01-13 15:13,Priya Shah,Manual input error,Resolved
+EX00025,2026-01-13,F07,FX rate difference,Medium,"$17,896.83",2026-01-13 08:12,2026-01-13 14:16,Tom Becker,FX rate source difference,Resolved
+EX00026,2026-01-13,F07,Corporate action not applied,Medium,"$25,561.86",2026-01-13 16:12,2026-01-17 09:58,Priya Shah,Corporate action not booked,Resolved
+EX00027,2026-01-14,F01,Stale price,Low,"$1,752.01",2026-01-14 15:03,2026-01-14 16:49,Tom Becker,Vendor price feed late,Resolved
+EX00028,2026-01-14,F02,Corporate action not applied,Medium,"$54,602.63",2026-01-14 11:10,2026-01-16 12:19,Tom Becker,Corporate action not booked,Resolved
+EX00029,2026-01-14,F06,Stale price,Medium,"$21,107.02",2026-01-14 08:33,2026-01-14 10:48,Marcus Lee,Vendor price feed late,Resolved
+EX00030,2026-01-14,F08,Stale price,Low,"$11,820.99",2026-01-14 09:18,2026-01-14 10:18,Marcus Lee,Vendor price feed late,Resolved
+EX00031,2026-01-15,F08,Stale price,Medium,"$72,342.02",2026-01-15 10:00,2026-01-16 02:01,Marcus Lee,Vendor price feed late,Resolved
+EX00032,2026-01-15,F08,Corporate action not applied,High,"$197,450.42",2026-01-15 12:27,2026-01-15 20:39,Priya Shah,Corporate action not booked,Resolved
+EX00033,2026-01-16,F01,Missing trade,Low,"$9,360.75",2026-01-16 15:40,2026-01-16 19:22,Tom Becker,Manual input error,Resolved
+EX00034,2026-01-16,F02,Cash break,Low,"$1,151.88",2026-01-16 12:22,2026-01-20 00:44,Tom Becker,Custodian cash mismatch,Resolved
+EX00035,2026-01-19,F07,Corporate action not applied,High,"$93,068.68",2026-01-19 12:33,2026-01-22 21:15,,Corporate action not booked,Resolved
+EX00036,2026-01-19,F07,Cash break,Low,"$4,617.01",2026-01-19 10:26,2026-01-21 19:49,Ana Silva,Custodian cash mismatch,Resolved
+EX00037,2026-01-19,F08,Cash break,Medium,"$31,150.33",2026-01-19 08:48,2026-01-24 00:22,Tom Becker,Custodian cash mismatch,Resolved
+EX00038,2026-01-20,F01,Missing trade,Medium,"$15,499.88",2026-01-20 14:45,2026-01-20 18:45,Priya Shah,Manual input error,Resolved
+EX00039,2026-01-20,F01,Stale price,Medium,"$47,625.21",2026-01-20 13:14,2026-01-20 15:01,Ana Silva,Vendor price feed late,Resolved
+EX00040,2026-01-20,F03,Cash break,Medium,"$27,084.36",2026-01-20 13:05,2026-01-21 05:17,Ana Silva,Custodian cash mismatch,Resolved
+EX00041,2026-01-20,F07,Corporate action not applied,High,"$78,624.85",2026-01-20 15:38,2026-01-21 15:45,Ana Silva,Corporate action not booked,Resolved
+EX00042,2026-01-21,F02,Corporate action not applied,Medium,"$26,366.51",2026-01-21 14:12,2026-01-22 01:14,Marcus Lee,Corporate action not booked,Resolved
+EX00043,2026-01-21,F05,FX rate difference,Low,"$12,217.73",2026-01-21 09:00,2026-01-22 17:11,Ana Silva,FX rate source difference,Resolved
+EX00044,2026-01-22,F01,Cash break,Medium,"$25,336.30",2026-01-22 11:45,2026-01-24 00:43,Ana Silva,Custodian cash mismatch,Resolved
+EX00045,2026-01-22,F03,Missing trade,Medium,"$32,078.41",2026-01-22 08:54,2026-01-22 18:57,Grace Okafor,Manual input error,Resolved
+EX00046,2026-01-22,F03,Stale price,Medium,"$34,075.50",2026-01-22 09:12,2026-01-22 12:43,Priya Shah,Vendor price feed late,Resolved
+EX00047,2026-01-22,F08,Stale price,Medium,"$31,737.03",2026-01-22 15:13,2026-01-22 16:57,Priya Shah,Vendor price feed late,Resolved
+EX00048,2026-01-23,F02,Stale price,Medium,"$58,069.24",2026-01-23 09:03,2026-01-23 11:50,Tom Becker,Vendor price feed late,Resolved
+EX00049,2026-01-23,F03,Missing trade,Medium,"$33,503.01",2026-01-23 09:38,2026-01-23 16:23,Tom Becker,Manual input error,Resolved
+EX00050,2026-01-23,F07,Stale price,Low,"$7,797.22",2026-01-23 09:33,2026-01-23 10:50,Tom Becker,Vendor price feed late,Resolved
+EX00051,2026-01-23,F07,Cash break,Medium,"$56,188.49",2026-01-23 12:51,2026-01-24 23:35,Ana Silva,Custodian cash mismatch,Resolved
+EX00052,2026-01-23,F08,FX rate difference,Medium,"$21,259.97",2026-01-23 09:15,2026-01-23 13:45,Ana Silva,FX rate source difference,Resolved
+EX00053,2026-01-26,F07,Corporate action not applied,Medium,"$19,628.07",2026-01-26 09:50,2026-01-26 13:39,Marcus Lee,Corporate action not booked,Resolved
+EX00054,2026-01-27,F08,Cash break,Medium,"$18,748.80",2026-01-27 13:19,2026-02-05 05:03,Ana Silva,Custodian cash mismatch,Resolved
+EX00055,2026-01-28,F01,Cash break,Low,"$6,401.38",2026-01-28 14:47,2026-01-30 03:28,Priya Shah,Custodian cash mismatch,Resolved
+EX00056,2026-01-28,F01,Stale price,Low,"$11,266.14",2026-01-28 15:09,2026-01-28 19:10,,Vendor price feed late,Resolved
+EX00057,2026-01-28,F04,Missing trade,Medium,"$36,716.83",2026-01-28 15:16,2026-01-29 18:04,Tom Becker,Manual input error,Resolved
+EX00058,2026-01-28,F06,Corporate action not applied,Medium,"$44,568.23",2026-01-28 13:50,2026-01-28 19:34,Priya Shah,Corporate action not booked,Resolved
+EX00059,2026-01-28,F06,Stale price,Medium,"$29,264.53",2026-01-28 09:46,2026-01-28 13:43,Ana Silva,Vendor price feed late,Resolved
+EX00060,2026-01-28,F07,FX rate difference,Low,"$9,636.08",2026-01-28 09:12,2026-01-29 00:34,Grace Okafor,FX rate source difference,Resolved
+EX00061,2026-01-28,F07,Missing trade,Low,"$10,446.63",2026-01-28 11:41,2026-01-29 19:09,Marcus Lee,Manual input error,Resolved
+EX00062,2026-01-29,F08,Missing trade,Low,"$5,471.29",2026-01-29 14:29,2026-01-30 01:04,Grace Okafor,Manual input error,Resolved
+EX00063,2026-01-29,F08,Corporate action not applied,High,"$80,701.94",2026-01-29 15:10,2026-01-30 22:23,Marcus Lee,Corporate action not booked,Resolved
+EX00064,2026-01-30,F01,Missing trade,Low,"$13,976.39",2026-01-30 10:53,2026-01-30 15:18,Ana Silva,Manual input error,Resolved
+EX00065,2026-01-30,F07,Corporate action not applied,High,"$77,974.38",2026-01-30 13:05,2026-01-31 08:01,Ana Silva,Corporate action not booked,Resolved
+EX00066,2026-01-30,F08,Missing trade,Low,"$4,719.50",2026-01-30 15:40,2026-01-30 16:59,Tom Becker,Manual input error,Resolved
+EX00067,2026-01-30,F08,Missing trade,Low,"$4,624.81",2026-01-30 08:58,2026-02-01 05:27,Grace Okafor,Manual input error,Resolved
+EX00068,2026-02-02,F01,Missing trade,Low,"$2,875.69",2026-02-02 14:22,2026-02-02 20:47,Tom Becker,Manual input error,Resolved
+EX00069,2026-02-02,F01,Missing trade,Medium,"$19,100.41",2026-02-02 12:09,2026-02-03 05:24,Marcus Lee,Manual input error,Resolved
+EX00070,2026-02-02,F02,Cash break,Medium,"$32,168.15",2026-02-02 14:49,2026-02-04 06:54,Ana Silva,Custodian cash mismatch,Resolved
+EX00071,2026-02-02,F07,Missing trade,Low,"$8,117.92",2026-02-02 14:48,2026-02-03 01:43,Marcus Lee,Manual input error,Resolved
+EX00072,2026-02-02,F07,Stale price,Medium,"$24,027.20",2026-02-02 12:22,2026-02-02 14:12,Grace Okafor,Vendor price feed late,Resolved
+EX00073,2026-02-02,F08,Missing trade,Low,"$10,001.96",2026-02-02 10:57,2026-02-05 08:08,Ana Silva,Manual input error,Resolved
+EX00074,2026-02-02,F08,Stale price,Medium,"$26,778.82",2026-02-02 15:32,2026-02-02 16:46,,Vendor price feed late,Resolved
+EX00075,2026-02-03,F02,Corporate action not applied,Low,"$10,629.92",2026-02-03 09:09,2026-02-04 17:52,Ana Silva,Corporate action not booked,Resolved
+EX00076,2026-02-03,F02,Cash break,Low,"$4,974.42",2026-02-03 09:08,2026-02-07 11:52,Grace Okafor,Custodian cash mismatch,Resolved
+EX00077,2026-02-03,F08,Stale price,Low,"$2,981.40",2026-02-03 15:37,2026-02-03 16:23,Marcus Lee,Vendor price feed late,Resolved
+EX00078,2026-02-03,F08,Missing trade,Low,"$7,346.14",2026-02-03 13:01,2026-02-04 00:12,Ana Silva,Manual input error,Resolved
+EX00079,2026-02-04,F03,Cash break,Medium,"$33,947.87",2026-02-04 14:43,2026-02-05 13:28,Grace Okafor,Custodian cash mismatch,Resolved
+EX00080,2026-02-04,F05,Missing trade,Medium,"$67,116.15",2026-02-04 09:34,2026-02-05 02:31,Grace Okafor,Manual input error,Resolved
+EX00081,2026-02-04,F06,Cash break,Low,"$6,562.33",2026-02-04 08:18,2026-02-04 12:35,Priya Shah,Custodian cash mismatch,Resolved
+EX00082,2026-02-05,F07,Corporate action not applied,Medium,"$59,186.75",2026-02-05 11:21,2026-02-06 20:55,Marcus Lee,Corporate action not booked,Resolved
+EX00083,2026-02-05,F08,Cash break,Medium,"$29,778.87",2026-02-05 12:09,2026-02-05 19:36,Ana Silva,Custodian cash mismatch,Resolved
+EX00084,2026-02-06,F08,Cash break,Medium,"$25,966.03",2026-02-06 14:02,2026-02-07 17:17,Grace Okafor,Custodian cash mismatch,Resolved
+EX00085,2026-02-09,F01,Stale price,Low,"$1,585.31",2026-02-09 08:15,2026-02-09 09:05,Priya Shah,Vendor price feed late,Resolved
+EX00086,2026-02-09,F03,Missing trade,Low,"$10,343.24",2026-02-09 13:15,2026-02-10 02:51,Ana Silva,Manual input error,Resolved
+EX00087,2026-02-09,F05,Cash break,Low,"$5,972.70",2026-02-09 16:22,2026-02-12 08:53,Ana Silva,Custodian cash mismatch,Resolved
+EX00088,2026-02-10,F07,Missing trade,Medium,"$57,897.56",2026-02-10 10:41,2026-02-10 21:44,Tom Becker,Manual input error,Resolved
+EX00089,2026-02-11,F04,Stale price,Medium,"$15,172.67",2026-02-11 16:26,2026-02-11 22:34,Priya Shah,Vendor price feed late,Resolved
+EX00090,2026-02-12,F04,Cash break,Medium,"$15,595.20",2026-02-12 09:57,2026-02-14 21:02,Grace Okafor,Custodian cash mismatch,Resolved
+EX00091,2026-02-12,F07,Cash break,Low,"$10,901.97",2026-02-12 14:26,2026-02-13 00:03,Grace Okafor,Custodian cash mismatch,Resolved
+EX00092,2026-02-12,F08,Corporate action not applied,Medium,"$40,139.14",2026-02-12 08:47,2026-02-13 10:27,Priya Shah,Corporate action not booked,Resolved
+EX00093,2026-02-13,F02,Stale price,Low,"$4,692.52",2026-02-13 15:18,2026-02-13 19:10,Grace Okafor,Vendor price feed late,Resolved
+EX00094,2026-02-13,F03,Cash break,Medium,"$22,286.57",2026-02-13 14:18,2026-02-13 17:22,Tom Becker,Custodian cash mismatch,Resolved
+EX00095,2026-02-13,F05,Stale price,Low,"$10,720.00",2026-02-13 09:44,2026-02-13 22:47,Grace Okafor,Vendor price feed late,Resolved
+EX00096,2026-02-13,F05,Missing trade,Medium,"$21,617.96",2026-02-13 15:32,2026-02-14 01:32,Marcus Lee,Manual input error,Resolved
+EX00097,2026-02-13,F08,Stale price,Medium,"$15,211.25",2026-02-13 11:12,2026-02-13 14:57,Marcus Lee,Vendor price feed late,Resolved
+EX00098,2026-02-13,F08,Corporate action not applied,Low,"$14,183.02",2026-02-13 16:06,2026-02-14 01:14,Tom Becker,Corporate action not booked,Resolved
+EX00099,2026-02-16,F01,Stale price,Low,"$8,357.64",2026-02-16 09:34,2026-02-16 11:44,Priya Shah,Vendor price feed late,Resolved
+EX00100,2026-02-16,F03,Cash break,Low,"$12,026.14",2026-02-16 08:56,2026-02-17 10:41,Priya Shah,Custodian cash mismatch,Resolved
+EX00101,2026-02-16,F04,Stale price,Low,"$9,744.58",2026-02-16 09:10,2026-02-16 17:17,Grace Okafor,Vendor price feed late,Resolved
+EX00102,2026-02-16,F04,Cash break,Medium,"$15,590.03",2026-02-16 12:36,2026-02-17 07:21,Grace Okafor,Custodian cash mismatch,Resolved
+EX00103,2026-02-16,F04,Missing trade,Medium,"$24,213.87",2026-02-16 12:57,2026-02-16 17:28,Grace Okafor,Manual input error,Resolved
+EX00104,2026-02-16,F04,Missing trade,Low,"$8,051.37",2026-02-16 14:33,2026-02-17 22:37,Ana Silva,Manual input error,Resolved
+EX00105,2026-02-16,F05,Stale price,Medium,"$22,311.08",2026-02-16 15:11,2026-02-16 16:50,Priya Shah,Vendor price feed late,Resolved
+EX00106,2026-02-16,F07,Cash break,Low,"$10,915.06",2026-02-16 10:06,2026-02-16 15:53,Marcus Lee,Custodian cash mismatch,Resolved
+EX00107,2026-02-16,F07,FX rate difference,High,"$98,516.60",2026-02-16 14:36,2026-02-16 18:59,Marcus Lee,FX rate source difference,Resolved
+EX00108,2026-02-17,F03,FX rate difference,Low,"$4,745.45",2026-02-17 09:23,2026-02-17 17:24,Ana Silva,FX rate source difference,Resolved
+EX00109,2026-02-17,F06,Cash break,Low,"$10,510.26",2026-02-17 11:57,2026-02-18 20:43,Grace Okafor,Custodian cash mismatch,Resolved
+EX00110,2026-02-17,F07,Stale price,Low,"$7,359.18",2026-02-17 15:49,2026-02-17 17:00,Grace Okafor,Vendor price feed late,Resolved
+EX00111,2026-02-17,F07,Missing trade,Medium,"$22,557.92",2026-02-17 13:17,2026-02-17 22:16,Marcus Lee,Manual input error,Resolved
+EX00112,2026-02-18,F03,Stale price,Low,"$11,305.11",2026-02-18 11:53,2026-02-18 14:58,Grace Okafor,Vendor price feed late,Resolved
+EX00113,2026-02-18,F05,Missing trade,Low,"$3,637.18",2026-02-18 11:55,2026-02-18 18:23,Tom Becker,Manual input error,Resolved
+EX00114,2026-02-18,F08,Cash break,Low,"$9,255.89",2026-02-18 15:35,2026-02-19 11:59,Grace Okafor,Custodian cash mismatch,Resolved
+EX00115,2026-02-18,F08,FX rate difference,Low,"$13,441.08",2026-02-18 11:06,2026-02-19 01:25,Priya Shah,FX rate source difference,Resolved
+EX00116,2026-02-19,F02,Cash break,Medium,"$28,274.51",2026-02-19 10:54,2026-02-20 05:34,Tom Becker,Custodian cash mismatch,Resolved
+EX00117,2026-02-20,F02,Stale price,Low,"$11,406.69",2026-02-20 13:40,2026-02-20 16:48,Marcus Lee,Vendor price feed late,Resolved
+EX00118,2026-02-20,F04,Cash break,Low,"$1,695.27",2026-02-20 13:57,2026-02-21 09:23,Marcus Lee,Custodian cash mismatch,Resolved
+EX00119,2026-02-20,F07,Missing trade,Low,"$14,979.12",2026-02-20 08:11,2026-02-20 14:05,Marcus Lee,Manual input error,Resolved
+EX00120,2026-02-20,F08,Cash break,Low,"$6,998.72",2026-02-20 12:09,2026-02-21 16:22,Ana Silva,Custodian cash mismatch,Resolved
+EX00121,2026-02-20,F08,FX rate difference,Medium,"$23,232.74",2026-02-20 15:51,2026-02-20 18:10,Grace Okafor,FX rate source difference,Resolved
+EX00122,2026-02-23,F01,Cash break,Medium,"$22,628.77",2026-02-23 10:02,2026-02-24 15:21,Tom Becker,Custodian cash mismatch,Resolved
+EX00123,2026-02-23,F05,Stale price,Medium,"$23,643.16",2026-02-23 08:03,2026-02-23 09:20,Marcus Lee,Vendor price feed late,Resolved
+EX00124,2026-02-23,F06,Corporate action not applied,High,"$75,273.69",2026-02-23 16:29,2026-02-24 02:07,Priya Shah,Corporate action not booked,Resolved
+EX00125,2026-02-23,F07,Stale price,Medium,"$16,750.80",2026-02-23 14:43,2026-02-23 17:52,Ana Silva,Vendor price feed late,Resolved
+EX00126,2026-02-23,F07,Missing trade,Low,"$8,264.43",2026-02-23 09:29,2026-02-23 16:42,Priya Shah,Manual input error,Resolved
+EX00127,2026-02-23,F07,Missing trade,Medium,"$51,128.56",2026-02-23 13:32,2026-02-23 18:52,Tom Becker,Manual input error,Resolved
+EX00128,2026-02-23,F08,Cash break,Medium,"$25,221.85",2026-02-23 11:36,2026-02-25 05:34,Tom Becker,Custodian cash mismatch,Resolved
+EX00129,2026-02-24,F01,Missing trade,Medium,"$66,383.50",2026-02-24 11:32,2026-02-25 05:10,Priya Shah,Manual input error,Resolved
+EX00130,2026-02-24,F02,FX rate difference,Medium,"$21,329.36",2026-02-24 08:49,2026-02-24 12:33,Ana Silva,FX rate source difference,Resolved
+EX00131,2026-02-24,F06,Cash break,Low,"$11,753.54",2026-02-24 14:59,2026-02-25 15:01,Marcus Lee,Custodian cash mismatch,Resolved
+EX00132,2026-02-24,F07,Stale price,Medium,"$15,954.72",2026-02-24 11:21,2026-02-24 19:45,Grace Okafor,Vendor price feed late,Resolved
+EX00133,2026-02-25,F01,Corporate action not applied,Medium,"$60,878.04",2026-02-25 09:51,2026-02-25 22:48,Tom Becker,Corporate action not booked,Resolved
+EX00134,2026-02-25,F04,FX rate difference,Medium,"$30,140.42",2026-02-25 09:09,2026-02-25 12:21,Priya Shah,FX rate source difference,Resolved
+EX00135,2026-02-25,F05,Stale price,Low,"$3,322.52",2026-02-25 13:34,2026-02-25 16:01,Tom Becker,Vendor price feed late,Resolved
+EX00136,2026-02-25,F05,Missing trade,Low,"$10,427.71",2026-02-25 14:02,2026-02-25 20:30,Ana Silva,Manual input error,Resolved
+EX00137,2026-02-25,F05,Cash break,Low,"$13,779.74",2026-02-25 10:12,2026-02-25 21:54,Marcus Lee,Custodian cash mismatch,Resolved
+EX00138,2026-02-26,F07,FX rate difference,Low,"$11,604.54",2026-02-26 11:59,2026-02-26 23:11,Ana Silva,FX rate source difference,Resolved
+EX00139,2026-02-26,F07,Stale price,Low,"$5,938.86",2026-02-26 12:58,2026-02-26 14:06,Grace Okafor,Vendor price feed late,Resolved
+EX00140,2026-02-27,F04,Corporate action not applied,High,"$80,790.20",2026-02-27 08:28,2026-03-04 12:33,Priya Shah,Corporate action not booked,Resolved
+EX00141,2026-02-27,F06,Stale price,Low,"$4,538.93",2026-02-27 08:58,2026-02-27 09:28,Grace Okafor,Vendor price feed late,Resolved
+EX00142,2026-02-27,F06,Missing trade,Low,"$6,093.08",2026-02-27 12:28,2026-02-28 05:18,Tom Becker,Manual input error,Resolved
+EX00143,2026-02-27,F08,Stale price,Medium,"$16,355.36",2026-02-27 16:19,2026-02-27 17:28,Tom Becker,Vendor price feed late,Resolved
+EX00144,2026-02-27,F08,Stale price,Medium,"$70,805.05",2026-02-27 10:43,2026-02-27 15:38,Ana Silva,Vendor price feed late,Resolved
+EX00145,2026-03-02,F06,Corporate action not applied,Medium,"$27,043.15",2026-03-02 11:50,2026-03-05 07:08,Marcus Lee,Corporate action not booked,Resolved
+EX00146,2026-03-02,F06,Corporate action not applied,High,"$341,720.31",2026-03-02 10:56,2026-03-03 06:19,Ana Silva,Corporate action not booked,Resolved
+EX00147,2026-03-02,F07,Stale price,Low,"$13,363.82",2026-03-02 12:46,2026-03-02 15:39,Grace Okafor,Vendor price feed late,Resolved
+EX00148,2026-03-02,F08,Stale price,Medium,"$21,782.40",2026-03-02 16:02,2026-03-02 18:15,Grace Okafor,Vendor price feed late,Resolved
+EX00149,2026-03-03,F06,Cash break,Medium,"$19,268.98",2026-03-03 11:57,2026-03-04 15:14,Grace Okafor,Custodian cash mismatch,Resolved
+EX00150,2026-03-03,F08,Stale price,Medium,"$19,408.10",2026-03-03 14:35,2026-03-03 15:07,Grace Okafor,Vendor price feed late,Resolved
+EX00151,2026-03-04,F01,Cash break,Medium,"$27,724.61",2026-03-04 15:27,2026-03-04 20:22,Marcus Lee,Custodian cash mismatch,Resolved
+EX00152,2026-03-04,F01,FX rate difference,Low,$932.45,2026-03-04 13:09,2026-03-05 02:34,Ana Silva,FX rate source difference,Resolved
+EX00153,2026-03-04,F03,Stale price,Low,"$12,244.88",2026-03-04 10:34,2026-03-04 23:37,Ana Silva,Vendor price feed late,Resolved
+EX00154,2026-03-04,F08,Cash break,Low,"$13,253.22",2026-03-04 12:26,2026-03-04 19:43,Ana Silva,Custodian cash mismatch,Resolved
+EX00155,2026-03-05,F03,Missing trade,Medium,"$28,960.66",2026-03-05 16:16,2026-03-06 05:22,Grace Okafor,Manual input error,Resolved
+EX00156,2026-03-05,F07,Stale price,Low,"$13,449.00",2026-03-05 13:59,2026-03-05 20:14,Tom Becker,Vendor price feed late,Resolved
+EX00157,2026-03-05,F07,FX rate difference,High,"$101,596.09",2026-03-05 15:07,2026-03-05 21:44,Tom Becker,FX rate source difference,Resolved
+EX00158,2026-03-05,F08,Corporate action not applied,Low,"$10,602.98",2026-03-05 11:46,2026-03-07 05:24,Ana Silva,Corporate action not booked,Resolved
+EX00159,2026-03-06,F03,Missing trade,Medium,"$34,369.56",2026-03-06 14:01,2026-03-06 16:41,Marcus Lee,Manual input error,Resolved
+EX00160,2026-03-06,F05,Cash break,Medium,"$51,115.31",2026-03-06 15:38,2026-03-10 04:09,Grace Okafor,Custodian cash mismatch,Resolved
+EX00161,2026-03-09,F04,FX rate difference,Medium,"$23,813.74",2026-03-09 13:12,2026-03-09 16:26,Marcus Lee,FX rate source difference,Resolved
+EX00162,2026-03-09,F07,Stale price,Low,"$8,393.01",2026-03-09 09:18,2026-03-09 11:19,Grace Okafor,Vendor price feed late,Resolved
+EX00163,2026-03-09,F07,FX rate difference,Medium,"$25,059.43",2026-03-09 12:33,2026-03-09 17:31,Grace Okafor,FX rate source difference,Resolved
+EX00164,2026-03-09,F08,Stale price,Medium,"$39,614.26",2026-03-09 09:55,2026-03-09 16:34,Tom Becker,Vendor price feed late,Resolved
+EX00165,2026-03-09,F08,Missing trade,Medium,"$60,900.20",2026-03-09 12:35,2026-03-10 00:53,Priya Shah,Manual input error,Resolved
+EX00166,2026-03-10,F05,Stale price,Low,"$13,799.07",2026-03-10 12:13,2026-03-10 15:51,Tom Becker,Vendor price feed late,Resolved
+EX00167,2026-03-10,F06,Cash break,Low,"$3,733.57",2026-03-10 11:35,2026-03-11 22:16,Tom Becker,Custodian cash mismatch,Resolved
+EX00168,2026-03-10,F08,FX rate difference,Medium,"$24,976.83",2026-03-10 12:02,2026-03-10 15:53,,FX rate source difference,Resolved
+EX00169,2026-03-11,F01,Cash break,High,"$89,422.17",2026-03-11 15:16,2026-03-12 19:14,Tom Becker,Custodian cash mismatch,Resolved
+EX00170,2026-03-11,F02,Cash break,Low,"$4,143.98",2026-03-11 14:54,2026-03-12 17:45,Tom Becker,Custodian cash mismatch,Resolved
+EX00171,2026-03-11,F04,Stale price,Low,"$12,394.96",2026-03-11 13:19,2026-03-11 13:49,Ana Silva,Vendor price feed late,Resolved
+EX00172,2026-03-11,F05,Stale price,Medium,"$16,821.11",2026-03-11 10:28,2026-03-11 15:11,Priya Shah,Vendor price feed late,Resolved
+EX00173,2026-03-12,F07,Cash break,Medium,"$30,570.25",2026-03-12 14:38,2026-03-13 01:00,Ana Silva,Custodian cash mismatch,Resolved
+EX00174,2026-03-13,F06,Stale price,Medium,"$36,732.26",2026-03-13 09:06,2026-03-13 13:45,Grace Okafor,Vendor price feed late,Resolved
+EX00175,2026-03-13,F08,Cash break,Low,$959.23,2026-03-13 15:22,2026-03-14 00:47,Grace Okafor,Custodian cash mismatch,Resolved
+EX00176,2026-03-13,F08,Missing trade,Low,"$12,650.06",2026-03-13 11:55,2026-03-14 11:23,Grace Okafor,Manual input error,Resolved
+EX00177,2026-03-16,F05,Stale price,Low,"$5,916.74",2026-03-16 14:44,2026-03-16 15:31,Priya Shah,Vendor price feed late,Resolved
+EX00178,2026-03-17,F02,Cash break,Low,"$3,129.87",2026-03-17 10:31,2026-03-18 22:11,Grace Okafor,Custodian cash mismatch,Resolved
+EX00179,2026-03-17,F03,Missing trade,Medium,"$32,446.20",2026-03-17 13:47,2026-03-17 18:48,Grace Okafor,Manual input error,Resolved
+EX00180,2026-03-17,F04,Missing trade,Low,"$7,950.52",2026-03-17 14:55,2026-03-17 19:09,Marcus Lee,Manual input error,Resolved
+EX00181,2026-03-18,F01,Corporate action not applied,Medium,"$61,791.64",2026-03-18 15:05,2026-03-18 22:23,Marcus Lee,Corporate action not booked,Resolved
+EX00182,2026-03-18,F05,Corporate action not applied,High,"$154,024.30",2026-03-18 14:21,2026-03-18 17:24,Grace Okafor,Corporate action not booked,Resolved
+EX00183,2026-03-18,F08,FX rate difference,Medium,"$19,042.07",2026-03-18 11:30,2026-03-18 17:57,Grace Okafor,FX rate source difference,Resolved
+EX00184,2026-03-18,F08,Missing trade,Low,"$3,619.32",2026-03-18 08:49,2026-03-19 09:34,Tom Becker,Manual input error,Resolved
+EX00185,2026-03-19,F03,Missing trade,Low,"$14,374.73",2026-03-19 10:15,2026-03-19 17:36,Priya Shah,Manual input error,Resolved
+EX00186,2026-03-19,F06,Stale price,Medium,"$32,133.69",2026-03-19 09:22,2026-03-19 12:29,Grace Okafor,Vendor price feed late,Resolved
+EX00187,2026-03-19,F07,Stale price,Low,"$6,535.71",2026-03-19 15:22,2026-03-19 16:30,Tom Becker,Vendor price feed late,Resolved
+EX00188,2026-03-19,F07,Missing trade,Medium,"$39,720.57",2026-03-19 15:58,2026-03-19 18:10,Priya Shah,Manual input error,Resolved
+EX00189,2026-03-19,F07,Cash break,Low,"$1,341.71",2026-03-19 14:19,2026-03-21 05:12,Grace Okafor,Custodian cash mismatch,Resolved
+EX00190,2026-03-20,F04,Stale price,Low,"$11,841.42",2026-03-20 14:15,2026-03-20 16:27,Marcus Lee,Vendor price feed late,Resolved
+EX00191,2026-03-20,F05,FX rate difference,Low,"$13,536.48",2026-03-20 16:21,2026-03-20 18:26,Priya Shah,FX rate source difference,Resolved
+EX00192,2026-03-20,F05,Stale price,Medium,"$19,885.80",2026-03-20 11:30,2026-03-20 14:30,Grace Okafor,Vendor price feed late,Resolved
+EX00193,2026-03-20,F07,Missing trade,Medium,"$21,597.45",2026-03-20 10:51,2026-03-21 06:42,Grace Okafor,Manual input error,Resolved
+EX00194,2026-03-20,F07,Stale price,Medium,"$51,237.47",2026-03-20 14:03,2026-03-20 16:00,Priya Shah,Vendor price feed late,Resolved
+EX00195,2026-03-23,F01,Corporate action not applied,Low,"$12,451.19",2026-03-23 16:02,2026-03-24 05:04,Marcus Lee,Corporate action not booked,Resolved
+EX00196,2026-03-23,F02,Cash break,Low,"$2,638.83",2026-03-23 14:37,2026-03-30 20:24,Tom Becker,Custodian cash mismatch,Resolved
+EX00197,2026-03-23,F03,Cash break,High,"$100,580.43",2026-03-23 14:19,2026-03-24 21:44,,Custodian cash mismatch,Resolved
+EX00198,2026-03-23,F05,Corporate action not applied,Medium,"$21,794.57",2026-03-23 12:55,2026-03-24 07:11,Tom Becker,Corporate action not booked,Resolved
+EX00199,2026-03-23,F06,Stale price,Low,"$3,707.52",2026-03-23 09:48,2026-03-23 16:44,Priya Shah,Vendor price feed late,Resolved
+EX00200,2026-03-24,F01,Missing trade,Low,"$14,544.57",2026-03-24 13:21,2026-03-24 21:43,Grace Okafor,Manual input error,Resolved
+EX00201,2026-03-24,F07,Stale price,Low,"$4,040.01",2026-03-24 10:05,2026-03-24 14:35,Tom Becker,Vendor price feed late,Resolved
+EX00202,2026-03-25,F01,Stale price,Low,"$7,780.96",2026-03-25 13:51,2026-03-25 15:41,Grace Okafor,Vendor price feed late,Resolved
+EX00203,2026-03-25,F08,Missing trade,Low,"$12,984.62",2026-03-25 08:37,2026-03-25 12:30,Grace Okafor,Manual input error,Resolved
+EX00204,2026-03-26,F02,Missing trade,Low,"$4,107.07",2026-03-26 12:38,2026-03-26 22:10,Marcus Lee,Manual input error,Resolved
+EX00205,2026-03-26,F04,Cash break,Medium,"$33,691.48",2026-03-26 13:07,2026-03-30 00:52,Tom Becker,Custodian cash mismatch,Resolved
+EX00206,2026-03-26,F05,Cash break,Medium,"$20,279.34",2026-03-26 16:10,2026-03-26 23:27,Ana Silva,Custodian cash mismatch,Resolved
+EX00207,2026-03-27,F01,Stale price,Low,"$8,538.44",2026-03-27 12:50,2026-03-27 15:30,Ana Silva,Vendor price feed late,Resolved
+EX00208,2026-03-27,F05,FX rate difference,Medium,"$39,204.22",2026-03-27 12:15,2026-03-27 17:24,Tom Becker,FX rate source difference,Resolved
+EX00209,2026-03-30,F03,Cash break,Medium,"$50,895.72",2026-03-30 15:18,2026-04-01 15:25,Tom Becker,Custodian cash mismatch,Resolved
+EX00210,2026-03-30,F03,Corporate action not applied,Medium,"$24,983.98",2026-03-30 11:44,2026-04-02 09:20,Grace Okafor,Corporate action not booked,Resolved
+EX00211,2026-03-30,F04,Corporate action not applied,Medium,"$65,516.86",2026-03-30 12:39,2026-03-31 20:25,Ana Silva,Corporate action not booked,Resolved
+EX00212,2026-03-30,F05,Corporate action not applied,Low,"$13,423.02",2026-03-30 09:04,2026-04-01 01:29,Ana Silva,Corporate action not booked,Resolved
+EX00213,2026-03-30,F07,Stale price,Medium,"$18,903.22",2026-03-30 10:41,2026-03-30 12:29,Tom Becker,Vendor price feed late,Resolved
+EX00214,2026-03-31,F03,Cash break,Medium,"$61,593.93",2026-03-31 11:46,2026-03-31 22:41,Priya Shah,Custodian cash mismatch,Resolved
+EX00215,2026-03-31,F04,Stale price,Medium,"$18,984.45",2026-03-31 15:40,2026-03-31 17:54,Grace Okafor,Vendor price feed late,Resolved
+EX00216,2026-03-31,F07,Corporate action not applied,Low,"$11,801.89",2026-03-31 12:03,2026-04-03 02:36,Tom Becker,Corporate action not booked,Resolved
+EX00217,2026-04-01,F06,Missing trade,Low,"$4,812.07",2026-04-01 08:52,2026-04-01 13:41,Priya Shah,Manual input error,Resolved
+EX00218,2026-04-02,F03,FX rate difference,Low,"$4,698.01",2026-04-02 08:09,,Priya Shah,FX rate source difference,Open
+EX00219,2026-04-02,F03,Missing trade,Low,"$6,873.11",2026-04-02 16:14,2026-04-03 04:59,Tom Becker,Manual input error,Resolved
+EX00220,2026-04-02,F04,Cash break,Low,"$10,921.83",2026-04-02 11:32,2026-04-04 22:35,Priya Shah,Custodian cash mismatch,Resolved
+EX00221,2026-04-02,F07,Cash break,Low,"$5,423.96",2026-04-02 10:39,2026-04-03 02:57,Grace Okafor,Custodian cash mismatch,Resolved
+EX00222,2026-04-03,F02,Stale price,Low,"$4,693.21",2026-04-03 15:18,2026-04-03 18:13,Priya Shah,Vendor price feed late,Resolved
+EX00223,2026-04-03,F04,Missing trade,Low,"$2,472.41",2026-04-03 16:23,2026-04-03 23:02,Grace Okafor,Manual input error,Resolved
+EX00224,2026-04-03,F07,Corporate action not applied,Medium,"$21,537.93",2026-04-03 15:11,2026-04-04 14:56,Marcus Lee,Corporate action not booked,Resolved
+EX00225,2026-04-03,F08,FX rate difference,Low,"$11,845.17",2026-04-03 12:09,2026-04-03 16:11,Priya Shah,FX rate source difference,Resolved
+EX00226,2026-04-03,F08,Stale price,Medium,"$33,267.94",2026-04-03 09:11,2026-04-03 11:18,Priya Shah,Vendor price feed late,Resolved
+EX00227,2026-04-07,F03,Cash break,Medium,"$18,291.41",2026-04-07 13:02,2026-04-08 09:39,Grace Okafor,Custodian cash mismatch,Resolved
+EX00228,2026-04-07,F05,Stale price,Medium,"$22,199.31",2026-04-07 13:06,2026-04-07 16:19,Ana Silva,Vendor price feed late,Resolved
+EX00229,2026-04-07,F07,Cash break,Low,"$3,681.27",2026-04-07 12:38,2026-04-08 20:27,Priya Shah,Custodian cash mismatch,Resolved
+EX00230,2026-04-07,F07,Cash break,Low,"$4,235.53",2026-04-07 15:09,2026-04-09 10:03,Priya Shah,Custodian cash mismatch,Resolved
+EX00231,2026-04-08,F03,Cash break,Medium,"$24,158.91",2026-04-08 08:46,2026-04-10 02:10,Grace Okafor,Custodian cash mismatch,Resolved
+EX00232,2026-04-08,F06,Stale price,Low,"$9,299.56",2026-04-08 15:16,2026-04-08 18:48,Grace Okafor,Vendor price feed late,Resolved
+EX00233,2026-04-10,F05,Stale price,Medium,"$32,295.16",2026-04-10 15:39,2026-04-10 16:52,Ana Silva,Vendor price feed late,Resolved
+EX00234,2026-04-10,F07,Missing trade,Low,"$8,209.82",2026-04-10 15:57,2026-04-10 18:04,Priya Shah,Manual input error,Resolved
+EX00235,2026-04-10,F08,Stale price,Low,"$12,618.69",2026-04-10 12:24,2026-04-10 14:45,Marcus Lee,Vendor price feed late,Resolved
+EX00236,2026-04-13,F01,Stale price,Low,"$11,547.72",2026-04-13 08:55,2026-04-13 09:32,Priya Shah,Vendor price feed late,Resolved
+EX00237,2026-04-14,F03,Cash break,Medium,"$23,947.64",2026-04-14 12:31,2026-04-15 04:14,Tom Becker,Custodian cash mismatch,Resolved
+EX00238,2026-04-14,F03,FX rate difference,Medium,"$32,875.87",2026-04-14 11:41,2026-04-14 17:05,Grace Okafor,FX rate source difference,Resolved
+EX00239,2026-04-14,F04,FX rate difference,Low,"$7,346.55",2026-04-14 14:32,2026-04-14 15:48,Tom Becker,FX rate source difference,Resolved
+EX00240,2026-04-14,F05,Missing trade,Medium,"$22,164.79",2026-04-14 08:49,2026-04-14 19:29,Tom Becker,Manual input error,Resolved
+EX00241,2026-04-15,F02,FX rate difference,Medium,"$15,678.14",2026-04-15 11:37,2026-04-15 19:24,Ana Silva,FX rate source difference,Resolved
+EX00242,2026-04-15,F08,FX rate difference,Low,"$6,747.99",2026-04-15 14:40,2026-04-15 21:09,Marcus Lee,FX rate source difference,Resolved
+EX00243,2026-04-16,F03,Stale price,Medium,"$22,248.80",2026-04-16 15:54,2026-04-17 17:59,Marcus Lee,Vendor price feed late,Resolved
+EX00244,2026-04-16,F05,Cash break,Low,"$6,432.13",2026-04-16 10:11,2026-04-18 08:52,Priya Shah,Custodian cash mismatch,Resolved
+EX00245,2026-04-16,F06,Corporate action not applied,Medium,"$28,516.52",2026-04-16 12:59,2026-04-17 23:22,Tom Becker,Corporate action not booked,Resolved
+EX00246,2026-04-16,F07,FX rate difference,Medium,"$52,209.35",2026-04-16 12:06,2026-04-16 20:12,Priya Shah,FX rate source difference,Resolved
+EX00247,2026-04-16,F08,Corporate action not applied,Medium,"$17,774.07",2026-04-16 11:50,2026-04-17 03:34,Grace Okafor,Corporate action not booked,Resolved
+EX00248,2026-04-16,F08,Missing trade,Low,"$10,325.76",2026-04-16 08:34,2026-04-16 23:09,Marcus Lee,Manual input error,Resolved
+EX00249,2026-04-17,F03,FX rate difference,High,"$112,053.49",2026-04-17 09:09,2026-04-17 12:35,Ana Silva,FX rate source difference,Resolved
+EX00250,2026-04-20,F06,Cash break,Low,"$9,505.72",2026-04-20 16:12,2026-04-21 12:45,Marcus Lee,Custodian cash mismatch,Resolved
+EX00251,2026-04-21,F02,Stale price,Medium,"$15,170.12",2026-04-21 12:46,2026-04-21 15:48,Priya Shah,Vendor price feed late,Resolved
+EX00252,2026-04-21,F03,Cash break,Low,"$4,994.77",2026-04-21 14:24,2026-04-22 04:11,Tom Becker,Custodian cash mismatch,Resolved
+EX00253,2026-04-21,F06,Cash break,Medium,"$73,030.68",2026-04-21 09:35,2026-04-21 18:53,Tom Becker,Custodian cash mismatch,Resolved
+EX00254,2026-04-21,F07,Stale price,Low,"$3,722.43",2026-04-21 16:15,2026-04-21 17:50,Priya Shah,Vendor price feed late,Resolved
+EX00255,2026-04-21,F07,Stale price,Low,"$7,123.70",2026-04-21 08:20,,Grace Okafor,Vendor price feed late,Open
+EX00256,2026-04-21,F08,Cash break,Medium,"$20,906.20",2026-04-21 11:42,2026-04-21 21:48,Tom Becker,Custodian cash mismatch,Resolved
+EX00257,2026-04-21,F08,Cash break,Low,"$6,843.31",2026-04-21 15:38,2026-04-21 19:30,Priya Shah,Custodian cash mismatch,Resolved
+EX00258,2026-04-22,F04,FX rate difference,Medium,"$28,200.08",2026-04-22 08:16,2026-04-22 10:22,Priya Shah,FX rate source difference,Resolved
+EX00259,2026-04-22,F06,Stale price,Medium,"$51,588.44",2026-04-22 12:52,2026-04-22 13:29,Marcus Lee,Vendor price feed late,Resolved
+EX00260,2026-04-23,F02,Cash break,Medium,"$46,971.03",2026-04-23 08:35,2026-04-24 21:45,Grace Okafor,Custodian cash mismatch,Resolved
+EX00261,2026-04-23,F06,Stale price,Low,"$6,159.71",2026-04-23 08:12,2026-04-23 10:13,Ana Silva,Vendor price feed late,Resolved
+EX00262,2026-04-23,F08,Cash break,Medium,"$34,276.42",2026-04-23 16:24,2026-04-25 00:27,Ana Silva,Custodian cash mismatch,Resolved
+EX00263,2026-04-24,F02,Missing trade,High,"$140,111.21",2026-04-24 10:14,2026-04-24 22:40,Marcus Lee,Manual input error,Resolved
+EX00264,2026-04-24,F08,Missing trade,Medium,"$19,468.63",2026-04-24 15:12,,Ana Silva,Manual input error,Open
+EX00265,2026-04-24,F08,Stale price,Medium,"$34,555.81",2026-04-24 14:28,2026-04-25 17:56,Priya Shah,Vendor price feed late,Resolved
+EX00266,2026-04-27,F02,Stale price,Low,"$12,574.67",2026-04-27 13:03,2026-04-27 14:26,Priya Shah,Vendor price feed late,Resolved
+EX00267,2026-04-27,F06,FX rate difference,Medium,"$17,428.93",2026-04-27 14:50,2026-04-27 15:43,Grace Okafor,FX rate source difference,Resolved
+EX00268,2026-04-27,F07,Cash break,Medium,"$45,945.11",2026-04-27 12:08,2026-05-01 01:06,Marcus Lee,Custodian cash mismatch,Resolved
+EX00269,2026-04-27,F07,Stale price,Low,"$11,817.88",2026-04-27 15:55,2026-04-27 17:09,Grace Okafor,Vendor price feed late,Resolved
+EX00270,2026-04-27,F07,FX rate difference,Low,"$7,456.07",2026-04-27 14:10,2026-04-27 21:39,Priya Shah,FX rate source difference,Resolved
+EX00271,2026-04-27,F08,Cash break,Low,"$8,117.04",2026-04-27 10:44,2026-04-29 07:40,Priya Shah,Custodian cash mismatch,Resolved
+EX00272,2026-04-27,F08,Cash break,Medium,"$30,387.15",2026-04-27 14:25,2026-04-27 19:50,Tom Becker,Custodian cash mismatch,Resolved
+EX00273,2026-04-28,F07,Missing trade,Low,"$6,309.84",2026-04-28 13:27,2026-04-28 18:36,Priya Shah,Manual input error,Resolved
+EX00274,2026-04-28,F08,Missing trade,Low,"$2,732.65",2026-04-28 08:46,2026-04-29 16:30,Marcus Lee,Manual input error,Resolved
+EX00275,2026-04-29,F01,Cash break,Low,"$1,463.68",2026-04-29 10:52,2026-05-01 05:26,Marcus Lee,Custodian cash mismatch,Resolved
+EX00276,2026-04-29,F07,Stale price,Low,"$5,418.04",2026-04-29 08:53,2026-04-29 15:43,Ana Silva,Vendor price feed late,Resolved
+EX00277,2026-04-29,F08,Cash break,Medium,"$40,592.75",2026-04-29 16:09,2026-05-01 00:35,Grace Okafor,Custodian cash mismatch,Resolved
+EX00278,2026-04-29,F08,Cash break,Medium,"$34,035.13",2026-04-29 12:41,2026-05-01 11:40,Grace Okafor,Custodian cash mismatch,Resolved
+EX00279,2026-04-30,F03,Stale price,Low,"$9,949.44",2026-04-30 15:59,2026-04-30 17:32,Grace Okafor,Vendor price feed late,Resolved
+EX00280,2026-04-30,F03,Corporate action not applied,Medium,"$17,029.23",2026-04-30 09:00,2026-04-30 13:19,Ana Silva,Corporate action not booked,Resolved
+EX00281,2026-05-01,F04,FX rate difference,Medium,"$15,557.32",2026-05-01 15:40,2026-05-01 18:05,Tom Becker,FX rate source difference,Resolved
+EX00282,2026-05-01,F07,Corporate action not applied,Medium,"$66,783.07",2026-05-01 08:06,2026-05-02 02:21,Tom Becker,Corporate action not booked,Resolved
+EX00283,2026-05-01,F07,Corporate action not applied,Medium,"$59,865.14",2026-05-01 10:07,2026-05-02 10:09,Ana Silva,Corporate action not booked,Resolved
+EX00284,2026-05-04,F05,Missing trade,Medium,"$41,129.21",2026-05-04 08:12,2026-05-04 19:11,Priya Shah,Manual input error,Resolved
+EX00285,2026-05-04,F07,Cash break,Low,"$8,220.16",2026-05-04 13:08,2026-05-05 09:28,Ana Silva,Custodian cash mismatch,Resolved
+EX00286,2026-05-04,F08,Cash break,Medium,"$26,135.39",2026-05-04 14:23,2026-05-08 00:23,Tom Becker,Custodian cash mismatch,Resolved
+EX00287,2026-05-05,F02,FX rate difference,High,"$99,593.72",2026-05-05 08:13,2026-05-05 09:24,Marcus Lee,FX rate source difference,Resolved
+EX00288,2026-05-05,F08,Stale price,Low,"$2,962.77",2026-05-05 10:30,2026-05-05 12:00,Priya Shah,Vendor price feed late,Resolved
+EX00289,2026-05-05,F08,FX rate difference,Low,"$10,886.35",2026-05-05 16:04,2026-05-05 23:00,Tom Becker,FX rate source difference,Resolved
+EX00290,2026-05-06,F07,Missing trade,Medium,"$34,730.50",2026-05-06 10:18,2026-05-06 11:58,Tom Becker,Manual input error,Resolved
+EX00291,2026-05-06,F07,Missing trade,Medium,"$56,611.20",2026-05-06 15:40,2026-05-07 01:00,Ana Silva,Manual input error,Resolved
+EX00292,2026-05-06,F08,Cash break,High,"$145,626.05",2026-05-06 10:54,2026-05-08 00:45,Grace Okafor,Custodian cash mismatch,Resolved
+EX00293,2026-05-07,F02,Cash break,Medium,"$53,215.77",2026-05-07 11:38,2026-05-07 23:40,Marcus Lee,Custodian cash mismatch,Resolved
+EX00294,2026-05-07,F04,Missing trade,Medium,"$61,449.28",2026-05-07 10:28,2026-05-07 20:05,Priya Shah,Manual input error,Resolved
+EX00295,2026-05-07,F06,Missing trade,Medium,"$51,724.62",2026-05-07 14:19,2026-05-07 18:59,Ana Silva,Manual input error,Resolved
+EX00296,2026-05-07,F06,Stale price,Low,"$13,738.67",2026-05-07 09:55,2026-05-07 19:11,Ana Silva,Vendor price feed late,Resolved
+EX00297,2026-05-08,F01,Stale price,Medium,"$34,184.46",2026-05-08 12:53,2026-05-08 13:40,Marcus Lee,Vendor price feed late,Resolved
+EX00298,2026-05-08,F06,Corporate action not applied,Medium,"$74,128.84",2026-05-08 14:48,2026-05-11 11:13,Marcus Lee,Corporate action not booked,Resolved
+EX00299,2026-05-08,F08,Missing trade,Low,"$5,594.65",2026-05-08 10:10,2026-05-08 19:50,Priya Shah,Manual input error,Resolved
+EX00300,2026-05-11,F01,Missing trade,Medium,"$29,146.72",2026-05-11 08:16,2026-05-11 15:51,Grace Okafor,Manual input error,Resolved
+EX00301,2026-05-11,F01,Cash break,Low,"$5,761.59",2026-05-11 11:17,2026-05-11 23:16,Ana Silva,Custodian cash mismatch,Resolved
+EX00302,2026-05-11,F05,Stale price,Low,"$6,561.64",2026-05-11 09:11,2026-05-11 17:34,Grace Okafor,Vendor price feed late,Resolved
+EX00303,2026-05-11,F06,Cash break,Low,"$5,472.53",2026-05-11 12:21,2026-05-13 01:36,Ana Silva,Custodian cash mismatch,Resolved
+EX00304,2026-05-11,F07,Corporate action not applied,Medium,"$31,143.36",2026-05-11 15:35,2026-05-12 11:16,Priya Shah,Corporate action not booked,Resolved
+EX00305,2026-05-11,F07,Corporate action not applied,Medium,"$47,215.74",2026-05-11 10:18,2026-05-12 15:47,Marcus Lee,Corporate action not booked,Resolved
+EX00306,2026-05-11,F08,Missing trade,Medium,"$40,596.63",2026-05-11 09:29,2026-05-11 17:01,Tom Becker,Manual input error,Resolved
+EX00307,2026-05-12,F07,FX rate difference,Medium,"$38,954.66",2026-05-12 14:46,2026-05-13 06:05,Ana Silva,FX rate source difference,Resolved
+EX00308,2026-05-12,F08,Corporate action not applied,Medium,"$74,084.71",2026-05-12 08:36,2026-05-14 12:16,Ana Silva,Corporate action not booked,Resolved
+EX00309,2026-05-12,F08,Missing trade,Low,"$13,392.52",2026-05-12 16:25,2026-05-13 03:53,Priya Shah,Manual input error,Resolved
+EX00310,2026-05-13,F01,Cash break,Medium,"$17,636.48",2026-05-13 12:22,2026-05-14 16:52,Priya Shah,Custodian cash mismatch,Resolved
+EX00311,2026-05-13,F07,FX rate difference,Low,"$4,236.00",2026-05-13 11:16,2026-05-14 09:05,Marcus Lee,FX rate source difference,Resolved
+EX00312,2026-05-13,F08,Cash break,Low,"$11,856.78",2026-05-13 11:00,2026-05-13 23:12,Grace Okafor,Custodian cash mismatch,Resolved
+EX00313,2026-05-14,F07,Stale price,Medium,"$22,187.88",2026-05-14 08:22,2026-05-14 13:50,Ana Silva,Vendor price feed late,Resolved
+EX00314,2026-05-15,F03,Missing trade,Low,"$2,977.52",2026-05-15 08:27,2026-05-15 13:37,Ana Silva,Manual input error,Resolved
+EX00315,2026-05-15,F06,Stale price,Medium,"$39,479.26",2026-05-15 11:50,2026-05-15 17:23,Marcus Lee,Vendor price feed late,Resolved
+EX00316,2026-05-15,F07,Corporate action not applied,High,"$95,568.32",2026-05-15 08:23,2026-05-15 22:11,Tom Becker,Corporate action not booked,Resolved
+EX00317,2026-05-18,F05,Corporate action not applied,High,"$263,468.79",2026-05-18 11:39,2026-05-19 01:37,Marcus Lee,Corporate action not booked,Resolved
+EX00318,2026-05-18,F08,Corporate action not applied,Medium,"$31,525.08",2026-05-18 12:27,2026-05-19 20:06,Grace Okafor,Corporate action not booked,Resolved
+EX00319,2026-05-19,F04,Cash break,Low,"$3,788.64",2026-05-19 11:53,2026-05-20 20:22,Priya Shah,Custodian cash mismatch,Resolved
+EX00320,2026-05-20,F07,Stale price,High,"$102,775.42",2026-05-20 09:14,2026-05-20 22:20,Marcus Lee,Vendor price feed late,Resolved
+EX00321,2026-05-20,F08,FX rate difference,Medium,"$24,564.89",2026-05-20 09:44,2026-05-20 11:59,Ana Silva,FX rate source difference,Resolved
+EX00322,2026-05-21,F02,Cash break,Medium,"$31,182.70",2026-05-21 16:13,2026-05-23 09:35,Grace Okafor,Custodian cash mismatch,Resolved
+EX00323,2026-05-22,F02,Missing trade,Medium,"$17,017.04",2026-05-22 16:29,2026-05-23 01:03,Tom Becker,Manual input error,Resolved
+EX00324,2026-05-22,F07,Stale price,Medium,"$26,583.55",2026-05-22 12:47,2026-05-22 15:56,Priya Shah,Vendor price feed late,Resolved
+EX00325,2026-05-25,F04,Missing trade,Medium,"$20,361.19",2026-05-25 09:26,2026-05-25 21:47,Ana Silva,Manual input error,Resolved
+EX00326,2026-05-25,F05,Missing trade,Low,"$10,757.55",2026-05-25 09:15,2026-05-25 15:48,Tom Becker,Manual input error,Resolved
+EX00327,2026-05-25,F05,Stale price,Low,"$7,735.39",2026-05-25 08:06,2026-05-25 09:51,Tom Becker,Vendor price feed late,Resolved
+EX00328,2026-05-25,F07,Stale price,Low,"$8,766.64",2026-05-25 12:52,2026-05-25 19:40,Ana Silva,Vendor price feed late,Resolved
+EX00329,2026-05-26,F01,Missing trade,High,"$99,084.61",2026-05-26 13:33,2026-05-26 19:39,Priya Shah,Manual input error,Resolved
+EX00330,2026-05-26,F08,Cash break,Medium,"$36,840.78",2026-05-26 14:43,2026-05-27 05:51,Tom Becker,Custodian cash mismatch,Resolved
+EX00331,2026-05-27,F05,Missing trade,Low,"$2,562.77",2026-05-27 13:02,2026-05-27 14:03,Marcus Lee,Manual input error,Resolved
+EX00332,2026-05-28,F01,FX rate difference,Medium,"$22,885.82",2026-05-28 14:28,2026-05-29 08:27,Tom Becker,FX rate source difference,Resolved
+EX00333,2026-05-28,F02,Corporate action not applied,Low,"$4,846.46",2026-05-28 09:59,2026-05-29 01:22,Priya Shah,Corporate action not booked,Resolved
+EX00334,2026-05-28,F06,Corporate action not applied,Medium,"$61,723.91",2026-05-28 14:42,2026-05-29 01:48,Ana Silva,Corporate action not booked,Resolved
+EX00335,2026-05-28,F07,Stale price,Low,"$14,545.86",2026-05-28 09:33,2026-05-28 12:26,Tom Becker,Vendor price feed late,Resolved
+EX00336,2026-05-28,F07,Cash break,Low,"$6,846.87",2026-05-28 14:22,2026-05-28 23:14,Tom Becker,Custodian cash mismatch,Resolved
+EX00337,2026-05-28,F08,FX rate difference,Medium,"$19,440.10",2026-05-28 08:49,2026-05-28 13:06,Grace Okafor,FX rate source difference,Resolved
+EX00338,2026-05-29,F08,Cash break,High,"$154,327.18",2026-05-29 11:28,2026-05-29 21:21,Ana Silva,Custodian cash mismatch,Resolved
+EX00339,2026-06-01,F02,Missing trade,Low,"$2,084.16",2026-06-01 15:42,2026-06-01 21:55,Tom Becker,Manual input error,Resolved
+EX00340,2026-06-01,F02,Stale price,Low,"$9,844.35",2026-06-01 08:58,2026-06-01 11:13,Marcus Lee,Vendor price feed late,Resolved
+EX00341,2026-06-01,F07,Stale price,Medium,"$15,199.87",2026-06-01 08:42,2026-06-01 11:19,Marcus Lee,Vendor price feed late,Resolved
+EX00342,2026-06-01,F07,FX rate difference,Medium,"$26,573.36",2026-06-01 14:28,2026-06-01 19:04,Priya Shah,FX rate source difference,Resolved
+EX00343,2026-06-01,F07,Cash break,Medium,"$17,238.79",2026-06-01 09:35,2026-06-02 23:58,Marcus Lee,Custodian cash mismatch,Resolved
+EX00344,2026-06-01,F07,Cash break,Low,"$6,161.04",2026-06-01 11:50,2026-06-02 11:28,Tom Becker,Custodian cash mismatch,Resolved
+EX00345,2026-06-01,F07,Stale price,Medium,"$25,302.27",2026-06-01 10:19,2026-06-01 14:44,Tom Becker,Vendor price feed late,Resolved
+EX00346,2026-06-02,F05,FX rate difference,Medium,"$48,740.05",2026-06-02 08:50,2026-06-02 12:43,Ana Silva,FX rate source difference,Resolved
+EX00347,2026-06-02,F06,Missing trade,Medium,"$23,180.33",2026-06-02 11:12,2026-06-02 22:15,Priya Shah,Manual input error,Resolved
+EX00348,2026-06-02,F07,Missing trade,Low,"$14,866.59",2026-06-02 15:17,2026-06-02 19:49,Priya Shah,Manual input error,Resolved
+EX00349,2026-06-02,F07,Corporate action not applied,Medium,"$19,797.22",2026-06-02 09:03,2026-06-02 22:49,Grace Okafor,Corporate action not booked,Resolved
+EX00350,2026-06-02,F08,FX rate difference,Medium,"$39,545.82",2026-06-02 16:11,2026-06-02 21:51,Priya Shah,FX rate source difference,Resolved
+EX00351,2026-06-03,F06,Missing trade,Low,"$8,897.87",2026-06-03 16:22,2026-06-03 20:21,Tom Becker,Manual input error,Resolved
+EX00352,2026-06-04,F01,Cash break,Medium,"$50,578.81",2026-06-04 09:28,2026-06-05 16:51,Marcus Lee,Custodian cash mismatch,Resolved
+EX00353,2026-06-04,F02,Stale price,Low,"$6,579.24",2026-06-04 09:39,2026-06-04 12:18,Marcus Lee,Vendor price feed late,Resolved
+EX00354,2026-06-04,F07,FX rate difference,Low,"$8,040.15",2026-06-04 11:32,2026-06-04 16:45,Tom Becker,FX rate source difference,Resolved
+EX00355,2026-06-04,F07,Stale price,Medium,"$25,674.13",2026-06-04 10:59,2026-06-04 18:01,Tom Becker,Vendor price feed late,Resolved
+EX00356,2026-06-04,F07,Missing trade,Medium,"$19,360.67",2026-06-04 11:00,2026-06-04 18:31,Priya Shah,Manual input error,Resolved
+EX00357,2026-06-04,F07,Stale price,High,"$88,656.56",2026-06-04 14:54,2026-06-04 17:38,Tom Becker,Vendor price feed late,Resolved
+EX00358,2026-06-04,F08,Cash break,High,"$216,981.82",2026-06-04 12:06,2026-06-05 02:04,Grace Okafor,Custodian cash mismatch,Resolved
+EX00359,2026-06-05,F04,Corporate action not applied,Medium,"$24,985.24",2026-06-05 10:44,2026-06-06 12:59,Tom Becker,Corporate action not booked,Resolved
+EX00360,2026-06-05,F08,FX rate difference,Medium,"$28,082.87",2026-06-05 12:42,2026-06-05 18:27,Marcus Lee,FX rate source difference,Resolved
+EX00361,2026-06-05,F08,Missing trade,Medium,"$26,389.53",2026-06-05 08:51,2026-06-05 13:57,Priya Shah,Manual input error,Resolved
+EX00362,2026-06-08,F07,FX rate difference,Medium,"$41,796.26",2026-06-08 13:03,2026-06-08 17:17,Priya Shah,FX rate source difference,Resolved
+EX00363,2026-06-08,F07,Missing trade,Medium,"$45,265.50",2026-06-08 12:06,2026-06-08 19:09,Tom Becker,Manual input error,Resolved
+EX00364,2026-06-10,F06,Cash break,Low,"$8,298.47",2026-06-10 12:04,2026-06-11 19:57,Tom Becker,Custodian cash mismatch,Resolved
+EX00365,2026-06-10,F08,Stale price,Low,"$5,117.99",2026-06-10 08:13,2026-06-10 18:15,Grace Okafor,Vendor price feed late,Resolved
+EX00366,2026-06-10,F08,Cash break,Medium,"$37,233.53",2026-06-10 13:14,2026-06-12 12:17,Grace Okafor,Custodian cash mismatch,Resolved
+EX00367,2026-06-11,F07,Missing trade,Low,"$14,343.79",2026-06-11 11:27,2026-06-12 10:01,Priya Shah,Manual input error,Resolved
+EX00368,2026-06-12,F06,Cash break,Medium,"$22,268.94",2026-06-12 10:53,2026-06-13 04:27,Grace Okafor,Custodian cash mismatch,Resolved
+EX00369,2026-06-12,F08,Missing trade,Low,"$2,206.12",2026-06-12 11:20,2026-06-12 17:59,Priya Shah,Manual input error,Resolved
+EX00370,2026-06-12,F08,Cash break,High,"$85,770.24",2026-06-12 11:01,2026-06-13 05:54,Marcus Lee,Custodian cash mismatch,Resolved
+EX00371,2026-06-15,F01,Corporate action not applied,High,"$175,493.57",2026-06-15 12:58,2026-06-15 19:43,Ana Silva,Corporate action not booked,Resolved
+EX00372,2026-06-15,F02,Cash break,Medium,"$27,894.31",2026-06-15 15:35,2026-06-16 07:53,Tom Becker,Custodian cash mismatch,Resolved
+EX00373,2026-06-15,F03,Stale price,Medium,"$38,377.47",2026-06-15 15:46,2026-06-16 07:23,Priya Shah,Vendor price feed late,Resolved
+EX00374,2026-06-15,F04,Missing trade,Medium,"$28,664.64",2026-06-15 12:39,2026-06-15 18:40,Grace Okafor,Manual input error,Resolved
+EX00375,2026-06-15,F04,Stale price,Low,"$12,760.18",2026-06-15 13:56,2026-06-15 19:55,Grace Okafor,Vendor price feed late,Resolved
+EX00376,2026-06-15,F07,Missing trade,Medium,"$15,993.57",2026-06-15 12:26,2026-06-16 02:49,Grace Okafor,Manual input error,Resolved
+EX00377,2026-06-15,F07,Cash break,Low,"$2,276.13",2026-06-15 10:08,2026-06-16 11:25,Grace Okafor,Custodian cash mismatch,Resolved
+EX00378,2026-06-15,F08,Stale price,Low,"$10,589.68",2026-06-15 09:58,2026-06-15 10:47,,Vendor price feed late,Resolved
+EX00379,2026-06-16,F01,Cash break,Medium,"$25,722.21",2026-06-16 11:25,2026-06-17 17:23,Grace Okafor,Custodian cash mismatch,Resolved
+EX00380,2026-06-16,F01,FX rate difference,Low,"$10,621.64",2026-06-16 14:59,2026-06-16 17:36,Grace Okafor,FX rate source difference,Resolved
+EX00381,2026-06-16,F04,Corporate action not applied,Medium,"$74,429.51",2026-06-16 08:03,2026-06-16 11:20,Priya Shah,Corporate action not booked,Resolved
+EX00382,2026-06-16,F06,Missing trade,Low,"$3,227.73",2026-06-16 14:25,2026-06-16 21:46,Priya Shah,Manual input error,Resolved
+EX00383,2026-06-16,F07,Stale price,Low,"$5,714.68",2026-06-16 16:25,2026-06-16 18:49,Priya Shah,Vendor price feed late,Resolved
+EX00384,2026-06-16,F08,Stale price,Low,"$9,092.34",2026-06-16 10:26,2026-06-16 13:23,Priya Shah,Vendor price feed late,Resolved
+EX00385,2026-06-16,F08,Corporate action not applied,Medium,"$27,076.49",2026-06-16 10:38,2026-06-16 15:39,Tom Becker,Corporate action not booked,Resolved
+EX00386,2026-06-17,F02,Missing trade,Medium,"$34,226.09",2026-06-17 15:43,2026-06-18 04:06,Ana Silva,Manual input error,Resolved
+EX00387,2026-06-17,F03,Missing trade,High,"$79,771.91",2026-06-17 14:22,2026-06-17 21:05,Tom Becker,Manual input error,Resolved
+EX00388,2026-06-17,F03,Cash break,Low,"$1,984.97",2026-06-17 08:01,2026-06-17 12:30,Ana Silva,Custodian cash mismatch,Resolved
+EX00389,2026-06-17,F04,Corporate action not applied,High,"$204,944.44",2026-06-17 15:15,,Tom Becker,Corporate action not booked,Open
+EX00390,2026-06-17,F04,Missing trade,Medium,"$21,830.49",2026-06-17 12:49,2026-06-21 02:20,Tom Becker,Manual input error,Resolved
+EX00391,2026-06-17,F06,Stale price,Low,"$11,290.38",2026-06-17 12:37,2026-06-17 15:52,Grace Okafor,Vendor price feed late,Resolved
+EX00392,2026-06-17,F06,Corporate action not applied,High,"$181,335.85",2026-06-17 12:18,2026-06-18 03:08,Priya Shah,Corporate action not booked,Resolved
+EX00393,2026-06-17,F06,Missing trade,Low,"$14,444.23",2026-06-17 12:07,2026-06-17 17:58,Priya Shah,Manual input error,Resolved
+EX00394,2026-06-17,F06,Missing trade,Low,"$6,436.26",2026-06-17 14:45,2026-06-18 19:44,Priya Shah,Manual input error,Resolved
+EX00395,2026-06-17,F06,Corporate action not applied,Medium,"$66,431.09",2026-06-17 15:33,2026-06-19 04:39,Priya Shah,Corporate action not booked,Resolved
+EX00396,2026-06-17,F06,Cash break,Medium,"$58,586.74",2026-06-17 12:04,2026-06-23 03:36,Marcus Lee,Custodian cash mismatch,Resolved
+EX00397,2026-06-17,F07,Cash break,Low,"$4,050.97",2026-06-17 10:29,2026-06-19 02:52,Ana Silva,Custodian cash mismatch,Resolved
+EX00398,2026-06-17,F07,Cash break,Low,"$9,107.63",2026-06-17 14:02,2026-06-18 16:25,Tom Becker,Custodian cash mismatch,Resolved
+EX00399,2026-06-17,F08,Corporate action not applied,Medium,"$17,849.51",2026-06-17 14:28,2026-06-18 07:01,Marcus Lee,Corporate action not booked,Resolved
+EX00400,2026-06-17,F08,Corporate action not applied,High,"$163,664.87",2026-06-17 14:58,2026-06-18 10:18,Marcus Lee,Corporate action not booked,Resolved
+EX00401,2026-06-17,F08,Missing trade,Medium,"$56,271.38",2026-06-17 14:43,2026-06-17 22:08,Grace Okafor,Manual input error,Resolved
+EX00402,2026-06-17,F08,Corporate action not applied,High,"$93,883.96",2026-06-17 12:06,2026-06-18 05:24,Grace Okafor,Corporate action not booked,Resolved
+EX00403,2026-06-18,F02,Stale price,Low,"$11,062.63",2026-06-18 16:28,2026-06-18 20:28,Marcus Lee,Vendor price feed late,Resolved
+EX00404,2026-06-18,F03,FX rate difference,Low,"$3,072.36",2026-06-18 08:02,2026-06-18 11:55,Priya Shah,FX rate source difference,Resolved
+EX00405,2026-06-18,F05,Cash break,Low,"$12,444.67",2026-06-18 15:34,2026-06-22 10:13,Marcus Lee,Custodian cash mismatch,Resolved
+EX00406,2026-06-18,F07,Cash break,Medium,"$21,328.69",2026-06-18 15:06,2026-06-19 21:03,Priya Shah,Custodian cash mismatch,Resolved
+EX00407,2026-06-18,F07,Missing trade,Medium,"$74,704.00",2026-06-18 13:27,2026-06-18 18:49,Ana Silva,Manual input error,Resolved
+EX00408,2026-06-18,F08,Stale price,Medium,"$37,898.29",2026-06-18 14:59,2026-06-18 15:45,Ana Silva,Vendor price feed late,Resolved
+EX00409,2026-06-19,F03,Stale price,Low,"$12,656.56",2026-06-19 14:25,2026-06-19 15:31,Ana Silva,Vendor price feed late,Resolved
+EX00410,2026-06-19,F08,Stale price,Low,"$8,163.58",2026-06-19 11:32,2026-06-19 14:26,Grace Okafor,Vendor price feed late,Resolved
+EX00411,2026-06-22,F01,Corporate action not applied,Medium,"$56,411.85",2026-06-22 09:47,2026-06-23 07:05,Grace Okafor,Corporate action not booked,Resolved
+EX00412,2026-06-22,F01,Cash break,Low,"$8,680.21",2026-06-22 10:31,2026-06-23 00:13,Marcus Lee,Custodian cash mismatch,Resolved
+EX00413,2026-06-22,F01,Corporate action not applied,Medium,"$41,171.65",2026-06-22 12:51,2026-06-23 17:28,Priya Shah,Corporate action not booked,Resolved
+EX00414,2026-06-22,F03,Stale price,Medium,"$64,471.35",2026-06-22 10:57,2026-06-22 11:56,Priya Shah,Vendor price feed late,Resolved
+EX00415,2026-06-22,F05,Cash break,Low,"$6,976.55",2026-06-22 14:23,2026-06-24 09:57,Ana Silva,Custodian cash mismatch,Resolved
+EX00416,2026-06-22,F07,Cash break,Medium,"$21,247.80",2026-06-22 13:48,2026-06-23 04:39,Priya Shah,Custodian cash mismatch,Resolved
+EX00417,2026-06-22,F08,Missing trade,High,"$113,313.59",2026-06-22 15:22,2026-06-22 23:55,Grace Okafor,Manual input error,Resolved
+EX00418,2026-06-23,F01,Cash break,Low,"$11,524.33",2026-06-23 12:22,2026-06-23 21:38,Grace Okafor,Custodian cash mismatch,Resolved
+EX00419,2026-06-23,F01,Missing trade,High,"$79,267.35",2026-06-23 16:10,2026-06-23 18:46,Ana Silva,Manual input error,Resolved
+EX00420,2026-06-23,F01,FX rate difference,Low,"$10,124.90",2026-06-23 12:52,2026-06-24 04:29,Grace Okafor,FX rate source difference,Resolved
+EX00421,2026-06-23,F01,Stale price,Medium,"$35,208.34",2026-06-23 14:09,2026-06-23 17:50,Ana Silva,Vendor price feed late,Resolved
+EX00422,2026-06-23,F02,Stale price,Medium,"$15,224.96",2026-06-23 14:05,2026-06-23 17:06,Priya Shah,Vendor price feed late,Resolved
+EX00423,2026-06-23,F05,Missing trade,Medium,"$17,200.24",2026-06-23 11:56,2026-06-23 14:11,Priya Shah,Manual input error,Resolved
+EX00424,2026-06-23,F07,Stale price,Medium,"$16,243.99",2026-06-23 08:29,2026-06-23 10:13,Grace Okafor,Vendor price feed late,Resolved
+EX00425,2026-06-23,F07,Cash break,Low,"$5,248.16",2026-06-23 13:21,2026-06-24 07:31,Tom Becker,Custodian cash mismatch,Resolved
+EX00426,2026-06-23,F08,Stale price,Low,"$3,997.88",2026-06-23 14:26,2026-06-23 15:04,Grace Okafor,Vendor price feed late,Resolved
+EX00427,2026-06-23,F08,FX rate difference,Low,"$5,186.21",2026-06-23 09:55,2026-06-23 14:18,Ana Silva,FX rate source difference,Resolved
+EX00428,2026-06-24,F02,Corporate action not applied,High,"$108,993.74",2026-06-24 08:11,2026-06-25 01:32,Priya Shah,Corporate action not booked,Resolved
+EX00429,2026-06-24,F03,Stale price,Low,"$6,343.10",2026-06-24 08:07,2026-06-24 09:44,Marcus Lee,Vendor price feed late,Resolved
+EX00430,2026-06-24,F03,Stale price,Medium,"$30,098.10",2026-06-24 13:39,2026-06-24 16:46,Priya Shah,Vendor price feed late,Resolved
+EX00431,2026-06-24,F04,Cash break,Medium,"$19,888.43",2026-06-24 08:31,2026-06-26 03:38,Priya Shah,Custodian cash mismatch,Resolved
+EX00432,2026-06-24,F05,Cash break,Medium,"$70,280.87",2026-06-24 12:34,2026-06-25 06:10,Marcus Lee,Custodian cash mismatch,Resolved
+EX00433,2026-06-24,F05,Stale price,Low,"$2,717.33",2026-06-24 10:47,2026-06-24 12:25,Ana Silva,Vendor price feed late,Resolved
+EX00434,2026-06-24,F07,Cash break,Low,"$7,974.38",2026-06-24 13:49,2026-06-25 10:34,,Custodian cash mismatch,Resolved
+EX00435,2026-06-24,F08,Cash break,Low,"$4,204.67",2026-06-24 16:09,2026-06-25 14:19,Ana Silva,Custodian cash mismatch,Resolved
+EX00436,2026-06-24,F08,Stale price,Medium,"$27,068.50",2026-06-24 11:36,2026-06-24 15:25,Marcus Lee,Vendor price feed late,Resolved
+EX00437,2026-06-25,F01,Missing trade,Low,"$9,665.73",2026-06-25 11:43,2026-06-26 04:07,Grace Okafor,Manual input error,Resolved
+EX00438,2026-06-25,F02,FX rate difference,Low,"$13,969.60",2026-06-25 10:45,2026-06-25 17:58,Priya Shah,FX rate source difference,Resolved
+EX00439,2026-06-25,F03,Stale price,Low,"$4,447.73",2026-06-25 08:56,2026-06-25 21:51,Marcus Lee,Vendor price feed late,Resolved
+EX00440,2026-06-25,F04,Corporate action not applied,High,"$123,537.69",2026-06-25 14:05,2026-06-26 04:55,Priya Shah,Corporate action not booked,Resolved
+EX00441,2026-06-25,F05,FX rate difference,Low,"$14,269.79",2026-06-25 15:13,2026-06-26 01:00,Grace Okafor,FX rate source difference,Resolved
+EX00442,2026-06-25,F06,FX rate difference,Medium,"$17,586.76",2026-06-25 13:16,2026-06-25 15:50,Tom Becker,FX rate source difference,Resolved
+EX00443,2026-06-26,F01,Corporate action not applied,Medium,"$56,347.50",2026-06-26 13:40,2026-06-27 00:49,Tom Becker,Corporate action not booked,Resolved
+EX00444,2026-06-26,F01,Cash break,Low,"$14,073.53",2026-06-26 12:02,2026-06-29 09:41,Grace Okafor,Custodian cash mismatch,Resolved
+EX00445,2026-06-26,F03,Cash break,Low,"$5,700.54",2026-06-26 11:39,2026-06-26 22:13,Marcus Lee,Custodian cash mismatch,Resolved
+EX00446,2026-06-26,F05,Missing trade,Low,"$12,660.21",2026-06-26 09:10,2026-06-26 16:09,Grace Okafor,Manual input error,Resolved
+EX00447,2026-06-26,F06,Cash break,Low,"$13,654.44",2026-06-26 10:14,2026-06-26 14:15,Tom Becker,Custodian cash mismatch,Resolved
+EX00448,2026-06-29,F04,Stale price,Medium,"$22,261.56",2026-06-29 15:26,2026-06-29 17:36,Priya Shah,Vendor price feed late,Resolved
+EX00449,2026-06-29,F05,Stale price,Medium,"$22,769.48",2026-06-29 13:02,2026-06-29 14:17,Priya Shah,Vendor price feed late,Resolved
+EX00450,2026-06-29,F08,Corporate action not applied,Medium,"$19,514.67",2026-06-29 08:46,2026-06-30 12:20,Marcus Lee,Corporate action not booked,Resolved
+EX00451,2026-06-30,F01,Cash break,Medium,"$51,616.07",2026-06-30 09:40,2026-07-01 19:21,Tom Becker,Custodian cash mismatch,Resolved
+EX00452,2026-07-01,F04,Stale price,Low,"$11,905.38",2026-07-01 10:45,2026-07-01 11:38,Priya Shah,Vendor price feed late,Resolved
+EX00453,2026-07-01,F04,Cash break,Low,"$5,298.64",2026-07-01 10:53,2026-07-01 22:07,Grace Okafor,Custodian cash mismatch,Resolved
+EX00454,2026-07-01,F04,Stale price,Low,"$1,601.79",2026-07-01 12:34,2026-07-01 13:37,Grace Okafor,Vendor price feed late,Resolved
+EX00455,2026-07-02,F01,Cash break,Medium,"$36,467.00",2026-07-02 12:39,2026-07-03 14:55,Marcus Lee,Custodian cash mismatch,Resolved
+EX00456,2026-07-02,F05,FX rate difference,Medium,"$49,788.30",2026-07-02 13:32,2026-07-02 19:26,Tom Becker,FX rate source difference,Resolved
+EX00457,2026-07-02,F08,Stale price,Medium,"$51,681.54",2026-07-02 11:20,2026-07-02 16:36,Priya Shah,Vendor price feed late,Resolved
+EX00458,2026-07-03,F02,FX rate difference,Low,"$9,977.37",2026-07-03 12:05,2026-07-03 16:49,Grace Okafor,FX rate source difference,Resolved
+EX00459,2026-07-03,F05,Cash break,Medium,"$57,300.23",2026-07-03 11:48,2026-07-06 13:56,Marcus Lee,Custodian cash mismatch,Resolved
+EX00460,2026-07-03,F07,Cash break,Medium,"$18,965.96",2026-07-03 09:00,2026-07-04 15:59,Grace Okafor,Custodian cash mismatch,Resolved
+EX00461,2026-07-03,F07,FX rate difference,Low,"$11,637.27",2026-07-03 09:32,2026-07-03 15:57,Grace Okafor,FX rate source difference,Resolved
+EX00462,2026-07-03,F07,Stale price,Low,"$3,820.18",2026-07-03 11:27,2026-07-03 13:42,Priya Shah,Vendor price feed late,Resolved
+EX00463,2026-07-06,F06,Cash break,Medium,"$41,252.45",2026-07-06 08:37,2026-07-06 23:43,Ana Silva,Custodian cash mismatch,Resolved
+EX00464,2026-07-07,F05,Cash break,Medium,"$21,534.38",2026-07-07 12:45,2026-07-10 06:51,Grace Okafor,Custodian cash mismatch,Resolved
+EX00465,2026-07-07,F07,Corporate action not applied,Medium,"$60,312.00",2026-07-07 15:02,2026-07-08 06:30,Marcus Lee,Corporate action not booked,Resolved
+EX00466,2026-07-07,F07,Cash break,Low,"$5,716.24",2026-07-07 15:21,2026-07-08 04:08,Marcus Lee,Custodian cash mismatch,Resolved
+EX00467,2026-07-07,F08,FX rate difference,Medium,"$27,194.17",2026-07-07 09:17,2026-07-07 17:17,Ana Silva,FX rate source difference,Resolved
+EX00468,2026-07-07,F08,Missing trade,Low,"$12,607.45",2026-07-07 13:19,2026-07-07 18:29,Grace Okafor,Manual input error,Resolved
+EX00469,2026-07-08,F03,Missing trade,Low,"$12,566.53",2026-07-08 11:19,2026-07-08 17:02,Ana Silva,Manual input error,Resolved
+EX00470,2026-07-09,F07,Cash break,Medium,"$22,721.92",2026-07-09 09:45,2026-07-10 15:49,Ana Silva,Custodian cash mismatch,Resolved
+EX00471,2026-07-10,F07,Missing trade,Medium,"$35,469.31",2026-07-10 12:43,2026-07-11 10:33,Tom Becker,Manual input error,Resolved
+EX00472,2026-07-10,F07,Missing trade,Low,"$2,696.09",2026-07-10 09:04,2026-07-10 13:45,Grace Okafor,Manual input error,Resolved
+EX00473,2026-07-10,F07,Missing trade,Low,"$6,977.53",2026-07-10 08:53,2026-07-10 18:20,Marcus Lee,Manual input error,Resolved
+EX00474,2026-07-10,F08,Missing trade,Medium,"$26,390.15",2026-07-10 10:22,2026-07-10 17:55,Priya Shah,Manual input error,Resolved
+EX00475,2026-07-13,F04,Cash break,Medium,"$26,227.83",2026-07-13 14:20,2026-07-14 16:58,Ana Silva,Custodian cash mismatch,Resolved
+EX00476,2026-07-14,F06,Stale price,Low,"$11,064.48",2026-07-14 08:07,2026-07-14 14:51,Ana Silva,Vendor price feed late,Resolved
+EX00477,2026-07-14,F07,Cash break,Low,"$8,157.58",2026-07-14 10:10,2026-07-14 21:22,Marcus Lee,Custodian cash mismatch,Resolved
+EX00478,2026-07-14,F07,Stale price,High,"$474,421.71",2026-07-14 09:27,2026-07-14 12:07,Tom Becker,Vendor price feed late,Resolved
+EX00479,2026-07-14,F08,Cash break,Low,"$2,650.50",2026-07-14 14:06,,,Custodian cash mismatch,Open
+EX00480,2026-07-14,F08,Missing trade,Low,"$8,570.70",2026-07-14 10:53,2026-07-14 16:05,Priya Shah,Manual input error,Resolved
+EX00481,2026-07-15,F01,Stale price,Medium,"$25,566.99",2026-07-15 11:57,2026-07-15 12:59,Tom Becker,Vendor price feed late,Resolved
+EX00482,2026-07-15,F03,Cash break,Medium,"$27,525.25",2026-07-15 11:35,2026-07-18 00:22,Grace Okafor,Custodian cash mismatch,Resolved
+EX00483,2026-07-15,F04,Missing trade,Medium,"$22,600.81",2026-07-15 15:19,2026-07-15 21:18,Grace Okafor,Manual input error,Resolved
+EX00484,2026-07-16,F03,FX rate difference,Medium,"$40,905.15",2026-07-16 09:50,2026-07-17 13:08,Grace Okafor,FX rate source difference,Resolved
+EX00485,2026-07-16,F07,Cash break,Low,"$6,678.88",2026-07-16 13:00,2026-07-17 22:32,Marcus Lee,Custodian cash mismatch,Resolved
+EX00486,2026-07-16,F08,Stale price,Medium,"$46,070.75",2026-07-16 09:04,2026-07-16 15:10,Tom Becker,Vendor price feed late,Resolved
+EX00487,2026-07-17,F03,Missing trade,Medium,"$50,278.17",2026-07-17 08:01,2026-07-18 11:10,Priya Shah,Manual input error,Resolved
+EX00488,2026-07-17,F05,Cash break,Medium,"$22,801.99",2026-07-17 08:30,2026-07-17 23:28,Grace Okafor,Custodian cash mismatch,Resolved
+EX00489,2026-07-17,F06,FX rate difference,Low,"$5,737.67",2026-07-17 08:51,2026-07-17 17:39,Priya Shah,FX rate source difference,Resolved
+EX00490,2026-07-20,F03,Stale price,Low,"$5,256.46",2026-07-20 12:49,2026-07-20 14:21,Grace Okafor,Vendor price feed late,Resolved
+EX00491,2026-07-20,F04,Cash break,Medium,"$64,956.02",2026-07-20 15:04,2026-07-21 06:48,Ana Silva,Custodian cash mismatch,Resolved
+EX00492,2026-07-20,F05,FX rate difference,Medium,"$45,861.43",2026-07-20 10:40,2026-07-20 11:54,Priya Shah,FX rate source difference,Resolved
+EX00493,2026-07-20,F07,Stale price,Low,"$9,304.03",2026-07-20 12:02,2026-07-20 13:47,Priya Shah,Vendor price feed late,Resolved
+EX00494,2026-07-20,F07,Stale price,Low,"$5,080.16",2026-07-20 12:21,2026-07-20 13:26,Marcus Lee,Vendor price feed late,Resolved
+EX00495,2026-07-20,F08,FX rate difference,Low,"$10,275.53",2026-07-20 08:13,2026-07-20 12:21,Marcus Lee,FX rate source difference,Resolved
+EX00496,2026-07-21,F01,Stale price,Low,"$7,598.73",2026-07-21 14:07,2026-07-21 15:48,Ana Silva,Vendor price feed late,Resolved
+EX00497,2026-07-21,F01,Cash break,Low,"$6,311.37",2026-07-21 13:33,2026-07-21 20:56,Ana Silva,Custodian cash mismatch,Resolved
+EX00498,2026-07-21,F03,Missing trade,Medium,"$44,888.99",2026-07-21 08:09,2026-07-21 14:28,Tom Becker,Manual input error,Resolved
+EX00499,2026-07-21,F04,FX rate difference,Medium,"$20,995.30",2026-07-21 09:23,2026-07-22 12:02,,FX rate source difference,Resolved
+EX00500,2026-07-21,F06,Stale price,Medium,"$27,690.64",2026-07-21 08:01,2026-07-21 10:53,Priya Shah,Vendor price feed late,Resolved
+EX00501,2026-07-21,F07,Cash break,Medium,"$16,852.83",2026-07-21 11:13,2026-07-21 19:04,Marcus Lee,Custodian cash mismatch,Resolved
+EX00502,2026-07-22,F01,Cash break,Medium,"$41,662.19",2026-07-22 12:49,2026-07-26 05:08,Priya Shah,Custodian cash mismatch,Resolved
+EX00503,2026-07-22,F01,Corporate action not applied,Medium,"$61,767.92",2026-07-22 08:20,2026-07-22 22:04,Ana Silva,Corporate action not booked,Resolved
+EX00504,2026-07-22,F07,Cash break,Low,"$3,467.79",2026-07-22 10:50,2026-07-23 14:45,Priya Shah,Custodian cash mismatch,Resolved
+EX00505,2026-07-22,F07,Missing trade,Low,"$9,584.85",2026-07-22 11:34,2026-07-22 18:18,Tom Becker,Manual input error,Resolved
+EX00506,2026-07-22,F07,Stale price,Low,"$1,684.79",2026-07-22 09:24,2026-07-22 11:16,Priya Shah,Vendor price feed late,Resolved
+EX00507,2026-07-22,F08,Cash break,Low,"$8,315.90",2026-07-22 08:20,2026-07-22 15:50,Grace Okafor,Custodian cash mismatch,Resolved
+EX00508,2026-07-23,F01,Cash break,High,"$104,879.54",2026-07-23 14:43,2026-07-23 23:43,Marcus Lee,Custodian cash mismatch,Resolved
+EX00509,2026-07-23,F01,Missing trade,Low,"$10,253.48",2026-07-23 08:57,2026-07-24 00:59,Grace Okafor,Manual input error,Resolved
+EX00510,2026-07-23,F02,Stale price,Low,"$5,958.90",2026-07-23 11:02,2026-07-23 12:18,Grace Okafor,Vendor price feed late,Resolved
+EX00511,2026-07-23,F03,Cash break,Low,"$14,290.09",2026-07-23 13:15,2026-07-23 22:41,Tom Becker,Custodian cash mismatch,Resolved
+EX00512,2026-07-23,F05,Cash break,Low,"$2,746.78",2026-07-23 12:23,2026-07-24 13:15,Ana Silva,Custodian cash mismatch,Resolved
+EX00513,2026-07-24,F01,Stale price,Medium,"$58,336.87",2026-07-24 11:31,2026-07-24 15:32,Priya Shah,Vendor price feed late,Resolved
+EX00514,2026-07-24,F06,Cash break,Low,"$2,865.31",2026-07-24 12:05,2026-07-25 13:00,Ana Silva,Custodian cash mismatch,Resolved
+EX00515,2026-07-24,F07,Corporate action not applied,High,"$135,967.33",2026-07-24 08:24,2026-07-24 22:40,Priya Shah,Corporate action not booked,Resolved
+EX00516,2026-07-27,F01,Missing trade,Medium,"$22,926.61",2026-07-27 10:24,,Marcus Lee,Manual input error,Open
+EX00517,2026-07-27,F04,Missing trade,High,"$177,194.19",2026-07-27 08:12,2026-07-27 22:38,Priya Shah,Manual input error,Resolved
+EX00518,2026-07-27,F05,Cash break,Low,"$8,093.58",2026-07-27 14:25,2026-07-30 04:25,,Custodian cash mismatch,Resolved
+EX00519,2026-07-27,F07,Corporate action not applied,Medium,"$28,335.78",2026-07-27 15:12,2026-07-28 16:35,Grace Okafor,Corporate action not booked,Resolved
+EX00520,2026-07-28,F02,FX rate difference,Low,"$14,384.20",2026-07-28 13:42,2026-07-28 19:39,Ana Silva,FX rate source difference,Resolved
+EX00521,2026-07-28,F04,Cash break,Low,"$10,889.61",2026-07-28 14:12,2026-07-30 02:48,Grace Okafor,Custodian cash mismatch,Resolved
+EX00522,2026-07-28,F08,Missing trade,Low,"$4,056.75",2026-07-28 10:44,2026-07-29 08:11,Ana Silva,Manual input error,Resolved
+EX00523,2026-07-28,F08,FX rate difference,Low,"$5,473.96",2026-07-28 15:20,2026-07-29 00:27,Grace Okafor,FX rate source difference,Resolved
+EX00524,2026-07-28,F08,Stale price,Low,"$7,094.79",2026-07-28 09:09,2026-07-28 17:27,Marcus Lee,Vendor price feed late,Resolved
+EX00525,2026-07-29,F02,FX rate difference,Medium,"$20,623.05",2026-07-29 08:55,2026-07-29 11:04,Marcus Lee,FX rate source difference,Resolved
+EX00526,2026-07-31,F01,Corporate action not applied,High,"$105,536.26",2026-07-31 11:56,2026-07-31 21:10,Marcus Lee,Corporate action not booked,Resolved
+EX00527,2026-07-31,F01,Stale price,Medium,"$17,196.51",2026-07-31 11:32,2026-07-31 19:39,Grace Okafor,Vendor price feed late,Resolved
+EX00528,2026-07-31,F04,Stale price,Medium,"$33,100.52",2026-07-31 12:55,2026-07-31 17:15,Ana Silva,Vendor price feed late,Resolved
+EX00529,2026-07-31,F05,Stale price,Low,"$11,948.22",2026-07-31 10:36,2026-07-31 14:28,Tom Becker,Vendor price feed late,Resolved
+EX00530,2026-08-03,F01,Missing trade,Medium,"$23,236.48",2026-08-03 14:15,2026-08-04 01:48,Priya Shah,Manual input error,Resolved
+EX00531,2026-08-03,F01,Missing trade,Low,"$9,308.51",2026-08-03 12:00,2026-08-03 13:17,Ana Silva,Manual input error,Resolved
+EX00532,2026-08-03,F06,Corporate action not applied,High,"$140,170.66",2026-08-03 11:10,2026-08-04 04:29,Marcus Lee,Corporate action not booked,Resolved
+EX00533,2026-08-03,F06,Cash break,Medium,"$35,757.24",2026-08-03 09:25,2026-08-05 09:04,Ana Silva,Custodian cash mismatch,Resolved
+EX00534,2026-08-04,F07,Corporate action not applied,High,"$439,365.41",2026-08-04 14:50,2026-08-05 12:27,Ana Silva,Corporate action not booked,Resolved
+EX00535,2026-08-05,F01,Stale price,Medium,"$27,083.71",2026-08-05 15:43,2026-08-06 18:24,Marcus Lee,Vendor price feed late,Resolved
+EX00536,2026-08-05,F05,Stale price,Low,"$2,580.91",2026-08-05 08:18,2026-08-05 09:37,Priya Shah,Vendor price feed late,Resolved
+EX00537,2026-08-05,F08,Cash break,Low,"$8,187.44",2026-08-05 15:51,2026-08-06 09:40,Ana Silva,Custodian cash mismatch,Resolved
+EX00538,2026-08-06,F01,Cash break,Low,"$6,979.34",2026-08-06 15:50,2026-08-07 16:38,Priya Shah,Custodian cash mismatch,Resolved
+EX00539,2026-08-07,F07,FX rate difference,Medium,"$33,224.69",2026-08-07 15:47,2026-08-08 05:59,Priya Shah,FX rate source difference,Resolved
+EX00540,2026-08-07,F08,Missing trade,Medium,"$19,757.30",2026-08-07 12:10,2026-08-07 22:20,Marcus Lee,Manual input error,Resolved
+EX00541,2026-08-10,F05,Cash break,Low,"$7,382.34",2026-08-10 09:46,2026-08-11 01:14,Grace Okafor,Custodian cash mismatch,Resolved
+EX00542,2026-08-10,F07,Cash break,Low,"$13,290.13",2026-08-10 12:23,2026-08-11 02:44,Tom Becker,Custodian cash mismatch,Resolved
+EX00543,2026-08-11,F08,Corporate action not applied,High,"$104,175.07",2026-08-11 11:25,2026-08-11 21:54,Tom Becker,Corporate action not booked,Resolved
+EX00544,2026-08-12,F06,Stale price,Low,"$14,256.37",2026-08-12 09:02,2026-08-12 10:29,,Vendor price feed late,Resolved
+EX00545,2026-08-13,F06,Missing trade,Low,"$6,868.24",2026-08-13 14:50,2026-08-13 23:49,Ana Silva,Manual input error,Resolved
+EX00546,2026-08-13,F07,Stale price,Low,"$12,429.23",2026-08-13 12:17,2026-08-13 15:06,Ana Silva,Vendor price feed late,Resolved
+EX00547,2026-08-13,F08,Stale price,Medium,"$19,266.61",2026-08-13 10:01,2026-08-13 16:01,Ana Silva,Vendor price feed late,Resolved
+EX00548,2026-08-17,F05,Stale price,Low,"$1,059.53",2026-08-17 13:54,2026-08-17 17:25,Marcus Lee,Vendor price feed late,Resolved
+EX00549,2026-08-17,F08,Stale price,Low,"$10,587.41",2026-08-17 12:18,2026-08-17 15:22,,Vendor price feed late,Resolved
+EX00550,2026-08-18,F02,Cash break,Medium,"$26,771.02",2026-08-18 15:28,2026-08-23 22:19,Marcus Lee,Custodian cash mismatch,Resolved
+EX00551,2026-08-18,F06,Missing trade,Low,"$9,588.71",2026-08-18 14:21,2026-08-19 03:16,Grace Okafor,Manual input error,Resolved
+EX00552,2026-08-19,F01,Corporate action not applied,Medium,"$32,776.47",2026-08-19 09:50,2026-08-23 11:05,Marcus Lee,Corporate action not booked,Resolved
+EX00553,2026-08-19,F02,Missing trade,Medium,"$17,865.47",2026-08-19 10:07,2026-08-19 18:51,Grace Okafor,Manual input error,Resolved
+EX00554,2026-08-19,F05,Cash break,Medium,"$32,012.62",2026-08-19 16:21,2026-08-20 08:38,Tom Becker,Custodian cash mismatch,Resolved
+EX00555,2026-08-19,F06,Missing trade,Low,"$2,139.87",2026-08-19 09:56,2026-08-19 13:04,Tom Becker,Manual input error,Resolved
+EX00556,2026-08-19,F08,Corporate action not applied,Medium,"$72,371.48",2026-08-19 14:04,2026-08-20 17:41,Marcus Lee,Corporate action not booked,Resolved
+EX00557,2026-08-20,F07,Stale price,Low,"$2,575.52",2026-08-20 10:41,2026-08-21 02:00,Priya Shah,Vendor price feed late,Resolved
+EX00558,2026-08-21,F01,Stale price,Medium,"$24,938.82",2026-08-21 10:38,2026-08-21 15:45,Ana Silva,Vendor price feed late,Resolved
+EX00559,2026-08-21,F01,Cash break,High,"$129,220.23",2026-08-21 09:36,,Marcus Lee,Custodian cash mismatch,Open
+EX00560,2026-08-24,F04,Stale price,Medium,"$18,804.76",2026-08-24 11:44,2026-08-24 14:00,Grace Okafor,Vendor price feed late,Resolved
+EX00561,2026-08-24,F07,Missing trade,Low,"$13,705.00",2026-08-24 09:40,2026-08-24 14:12,Ana Silva,Manual input error,Resolved
+EX00562,2026-08-25,F01,Cash break,Medium,"$51,865.13",2026-08-25 13:23,2026-08-31 09:36,Tom Becker,Custodian cash mismatch,Resolved
+EX00563,2026-08-25,F01,Cash break,Low,"$6,907.74",2026-08-25 08:13,2026-08-26 08:19,Tom Becker,Custodian cash mismatch,Resolved
+EX00564,2026-08-25,F04,FX rate difference,Low,"$10,703.53",2026-08-25 14:29,2026-08-26 01:22,Ana Silva,FX rate source difference,Resolved
+EX00565,2026-08-25,F07,Missing trade,Medium,"$43,149.03",2026-08-25 09:21,2026-08-26 15:07,Ana Silva,Manual input error,Resolved
+EX00566,2026-08-26,F01,Cash break,Medium,"$30,196.42",2026-08-26 12:40,2026-08-26 19:30,Ana Silva,Custodian cash mismatch,Resolved
+EX00567,2026-08-26,F05,Cash break,Low,"$14,625.34",2026-08-26 11:02,2026-08-27 21:33,Ana Silva,Custodian cash mismatch,Resolved
+EX00568,2026-08-26,F08,Cash break,Medium,"$27,575.86",2026-08-26 09:16,2026-08-26 14:01,Marcus Lee,Custodian cash mismatch,Resolved
+EX00569,2026-08-27,F04,Missing trade,Low,"$10,756.25",2026-08-27 11:32,2026-08-27 15:14,Priya Shah,Manual input error,Resolved
+EX00570,2026-08-27,F07,Cash break,Low,"$7,356.95",2026-08-27 15:02,2026-08-30 07:04,Tom Becker,Custodian cash mismatch,Resolved
+EX00571,2026-08-27,F07,Stale price,Low,"$3,558.27",2026-08-27 13:13,2026-08-28 02:56,Grace Okafor,Vendor price feed late,Resolved
+EX00572,2026-08-28,F01,Cash break,Low,"$7,619.82",2026-08-28 14:24,2026-08-29 06:57,Marcus Lee,Custodian cash mismatch,Resolved
+EX00573,2026-08-28,F03,Cash break,Low,"$11,117.99",2026-08-28 13:17,2026-08-29 10:26,Tom Becker,Custodian cash mismatch,Resolved
+EX00574,2026-08-28,F07,Stale price,High,"$80,036.43",2026-08-28 09:51,2026-08-28 10:50,Ana Silva,Vendor price feed late,Resolved
+EX00575,2026-08-28,F07,Stale price,Low,"$4,560.71",2026-08-28 09:55,2026-08-28 11:55,Ana Silva,Vendor price feed late,Resolved
+EX00576,2026-08-28,F08,Missing trade,Low,"$13,293.59",2026-08-28 15:36,2026-08-28 16:43,Marcus Lee,Manual input error,Resolved
+EX00577,2026-08-31,F08,Corporate action not applied,Medium,"$60,332.79",2026-08-31 16:25,2026-09-01 00:33,Tom Becker,Corporate action not booked,Resolved
+EX00578,2026-09-01,F03,Corporate action not applied,High,"$166,309.68",2026-09-01 14:05,2026-09-02 10:02,Tom Becker,Corporate action not booked,Resolved
+EX00579,2026-09-02,F07,Cash break,Medium,"$36,560.19",2026-09-02 15:36,2026-09-02 20:22,Tom Becker,Custodian cash mismatch,Resolved
+EX00580,2026-09-02,F08,Corporate action not applied,Medium,"$64,347.83",2026-09-02 14:24,2026-09-03 18:17,Priya Shah,Corporate action not booked,Resolved
+EX00581,2026-09-02,F08,Stale price,Medium,"$16,572.76",2026-09-02 11:54,2026-09-02 13:42,Marcus Lee,Vendor price feed late,Resolved
+EX00582,2026-09-02,F08,Stale price,Low,"$3,567.31",2026-09-02 08:37,2026-09-02 10:17,Grace Okafor,Vendor price feed late,Resolved
+EX00583,2026-09-03,F01,Cash break,Low,"$11,649.84",2026-09-03 11:11,2026-09-05 02:15,Ana Silva,Custodian cash mismatch,Resolved
+EX00584,2026-09-04,F03,Corporate action not applied,Medium,"$60,637.88",2026-09-04 11:26,2026-09-05 04:00,Priya Shah,Corporate action not booked,Resolved
+EX00585,2026-09-07,F08,Stale price,Medium,"$15,180.01",2026-09-07 10:11,2026-09-07 11:36,Grace Okafor,Vendor price feed late,Resolved
+EX00586,2026-09-08,F07,Stale price,Medium,"$16,789.29",2026-09-08 10:47,2026-09-08 11:34,Tom Becker,Vendor price feed late,Resolved
+EX00587,2026-09-08,F08,Missing trade,Low,"$6,249.00",2026-09-08 12:54,2026-09-09 04:11,Tom Becker,Manual input error,Resolved
+EX00588,2026-09-08,F08,Corporate action not applied,Low,"$13,655.36",2026-09-08 16:22,2026-09-09 11:32,Grace Okafor,Corporate action not booked,Resolved
+EX00589,2026-09-08,F08,Missing trade,Low,"$2,267.44",2026-09-08 12:42,2026-09-08 17:51,Tom Becker,Manual input error,Resolved
+EX00590,2026-09-08,F08,Missing trade,Low,"$9,738.54",2026-09-08 13:40,2026-09-08 22:02,Ana Silva,Manual input error,Resolved
+EX00591,2026-09-10,F02,Stale price,Low,"$14,976.44",2026-09-10 10:23,2026-09-10 15:18,Tom Becker,Vendor price feed late,Resolved
+EX00592,2026-09-10,F05,Corporate action not applied,Medium,"$18,589.30",2026-09-10 08:44,2026-09-11 05:54,Marcus Lee,Corporate action not booked,Resolved
+EX00593,2026-09-10,F08,Corporate action not applied,Medium,"$22,061.17",2026-09-10 14:30,2026-09-10 20:40,Ana Silva,Corporate action not booked,Resolved
+EX00594,2026-09-10,F08,Missing trade,Low,"$9,689.31",2026-09-10 13:54,2026-09-10 19:42,Marcus Lee,Manual input error,Resolved
+EX00595,2026-09-11,F03,Stale price,Medium,"$58,083.74",2026-09-11 08:35,2026-09-11 09:12,Tom Becker,Vendor price feed late,Resolved
+EX00596,2026-09-11,F04,Cash break,Medium,"$35,727.70",2026-09-11 13:31,2026-09-12 09:47,Marcus Lee,Custodian cash mismatch,Resolved
+EX00597,2026-09-11,F07,Stale price,Medium,"$35,054.95",2026-09-11 15:39,2026-09-11 18:14,Marcus Lee,Vendor price feed late,Resolved
+EX00598,2026-09-11,F07,Missing trade,High,"$383,488.36",2026-09-11 10:41,2026-09-11 20:45,Tom Becker,Manual input error,Resolved
+EX00599,2026-09-11,F08,Stale price,Medium,"$65,784.17",2026-09-11 14:08,2026-09-12 01:54,Grace Okafor,Vendor price feed late,Resolved
+EX00600,2026-09-14,F01,Stale price,Medium,"$37,018.85",2026-09-14 14:37,2026-09-14 19:10,Tom Becker,Vendor price feed late,Resolved
+EX00601,2026-09-14,F02,Corporate action not applied,High,"$125,836.98",2026-09-14 16:18,2026-09-14 20:20,Marcus Lee,Corporate action not booked,Resolved
+EX00602,2026-09-15,F07,Missing trade,Medium,"$37,913.25",2026-09-15 10:48,2026-09-15 15:41,Marcus Lee,Manual input error,Resolved
+EX00603,2026-09-16,F01,Corporate action not applied,Medium,"$28,617.41",2026-09-16 11:16,,Grace Okafor,Corporate action not booked,Open
+EX00604,2026-09-16,F03,Cash break,Medium,"$17,161.52",2026-09-16 11:02,2026-09-21 01:07,Grace Okafor,Custodian cash mismatch,Resolved
+EX00605,2026-09-16,F03,Missing trade,Low,"$5,335.67",2026-09-16 08:46,2026-09-16 12:52,Tom Becker,Manual input error,Resolved
+EX00606,2026-09-16,F05,Missing trade,Medium,"$30,046.28",2026-09-16 16:09,2026-09-17 03:11,Priya Shah,Manual input error,Resolved
+EX00607,2026-09-17,F02,FX rate difference,Medium,"$22,354.55",2026-09-17 12:30,2026-09-17 19:19,Priya Shah,FX rate source difference,Resolved
+EX00608,2026-09-17,F08,Cash break,Low,"$7,689.07",2026-09-17 08:49,2026-09-18 09:12,Priya Shah,Custodian cash mismatch,Resolved
+EX00609,2026-09-17,F08,Stale price,Low,"$8,527.08",2026-09-17 13:48,2026-09-17 16:44,Ana Silva,Vendor price feed late,Resolved
+EX00610,2026-09-18,F01,Stale price,Low,"$14,160.84",2026-09-18 10:58,2026-09-18 11:36,Ana Silva,Vendor price feed late,Resolved
+EX00611,2026-09-18,F02,Corporate action not applied,High,"$80,322.97",2026-09-18 14:20,2026-09-19 05:46,Grace Okafor,Corporate action not booked,Resolved
+EX00612,2026-09-18,F03,FX rate difference,Low,"$14,047.15",2026-09-18 10:36,2026-09-18 16:59,Marcus Lee,FX rate source difference,Resolved
+EX00613,2026-09-18,F07,Stale price,Medium,"$51,070.74",2026-09-18 11:24,2026-09-18 18:02,Tom Becker,Vendor price feed late,Resolved
+EX00614,2026-09-21,F03,Stale price,Low,"$3,616.29",2026-09-21 09:14,2026-09-21 20:03,Ana Silva,Vendor price feed late,Resolved
+EX00615,2026-09-21,F07,Stale price,Low,"$2,572.72",2026-09-21 16:06,2026-09-21 23:47,,Vendor price feed late,Resolved
+EX00616,2026-09-22,F01,Stale price,Medium,"$15,468.45",2026-09-22 13:09,2026-09-22 14:00,Ana Silva,Vendor price feed late,Resolved
+EX00617,2026-09-22,F07,Cash break,Medium,"$38,513.39",2026-09-22 10:26,2026-09-22 20:18,Marcus Lee,Custodian cash mismatch,Resolved
+EX00618,2026-09-22,F07,FX rate difference,Low,"$7,564.50",2026-09-22 10:34,2026-09-22 13:36,Tom Becker,FX rate source difference,Resolved
+EX00619,2026-09-22,F08,Stale price,Medium,"$41,548.50",2026-09-22 09:29,2026-09-22 10:44,Grace Okafor,Vendor price feed late,Resolved
+EX00620,2026-09-23,F02,Stale price,Medium,"$31,057.38",2026-09-23 12:15,2026-09-23 13:17,Priya Shah,Vendor price feed late,Resolved
+EX00621,2026-09-23,F03,Missing trade,Medium,"$17,619.25",2026-09-23 14:23,2026-09-24 15:46,Grace Okafor,Manual input error,Resolved
+EX00622,2026-09-23,F05,Stale price,Medium,"$28,001.09",2026-09-23 12:09,2026-09-23 20:28,Tom Becker,Vendor price feed late,Resolved
+EX00623,2026-09-23,F08,FX rate difference,Medium,"$65,684.23",2026-09-23 11:30,2026-09-23 21:03,Ana Silva,FX rate source difference,Resolved
+EX00624,2026-09-24,F01,Cash break,Low,"$6,211.62",2026-09-24 08:29,2026-09-24 19:36,Priya Shah,Custodian cash mismatch,Resolved
+EX00625,2026-09-24,F01,Stale price,Low,"$8,804.95",2026-09-24 14:02,2026-09-24 19:10,Grace Okafor,Vendor price feed late,Resolved
+EX00626,2026-09-24,F03,Stale price,Low,"$11,629.55",2026-09-24 11:45,2026-09-24 13:26,Marcus Lee,Vendor price feed late,Resolved
+EX00627,2026-09-24,F07,Corporate action not applied,Medium,"$36,646.59",2026-09-24 11:34,2026-09-24 22:23,Grace Okafor,Corporate action not booked,Resolved
+EX00628,2026-09-24,F08,Missing trade,Medium,"$17,799.39",2026-09-24 08:24,2026-09-24 11:47,Priya Shah,Manual input error,Resolved
+EX00629,2026-09-25,F01,Cash break,Low,"$8,069.54",2026-09-25 09:56,2026-09-25 17:30,Marcus Lee,Custodian cash mismatch,Resolved
+EX00630,2026-09-25,F02,Cash break,Medium,"$28,455.82",2026-09-25 11:03,2026-09-27 07:48,Priya Shah,Custodian cash mismatch,Resolved
+EX00631,2026-09-25,F03,Missing trade,Low,"$11,945.71",2026-09-25 11:33,2026-09-25 22:15,Priya Shah,Manual input error,Resolved
+EX00632,2026-09-25,F06,Missing trade,Medium,"$26,384.92",2026-09-25 13:13,2026-09-25 14:45,Marcus Lee,Manual input error,Resolved
+EX00633,2026-09-25,F08,Cash break,High,"$83,293.03",2026-09-25 14:24,2026-09-29 17:20,Grace Okafor,Custodian cash mismatch,Resolved
+EX00634,2026-09-28,F06,Cash break,Low,"$3,914.81",2026-09-28 08:53,2026-09-29 01:15,Priya Shah,Custodian cash mismatch,Resolved
+EX00635,2026-09-29,F01,Missing trade,Low,"$13,246.29",2026-09-29 08:49,2026-09-29 12:14,Priya Shah,Manual input error,Resolved
+EX00636,2026-09-29,F01,FX rate difference,Medium,"$46,193.83",2026-09-29 15:08,2026-09-29 23:21,Ana Silva,FX rate source difference,Resolved
+EX00637,2026-09-29,F03,Stale price,Medium,"$67,367.68",2026-09-29 09:41,2026-09-29 14:07,Grace Okafor,Vendor price feed late,Resolved
+EX00638,2026-09-29,F04,Stale price,Medium,"$16,019.74",2026-09-29 15:33,2026-09-29 16:54,Priya Shah,Vendor price feed late,Resolved
+EX00639,2026-09-29,F06,Stale price,Medium,"$20,023.14",2026-09-29 15:32,2026-09-29 17:13,Ana Silva,Vendor price feed late,Resolved
+EX00640,2026-09-29,F07,FX rate difference,Low,"$12,083.95",2026-09-29 11:14,2026-09-29 13:03,Grace Okafor,FX rate source difference,Resolved
+EX00641,2026-09-29,F08,Stale price,Medium,"$32,428.31",2026-09-29 16:06,2026-09-30 01:41,Tom Becker,Vendor price feed late,Resolved
+EX00642,2026-09-29,F08,Missing trade,High,"$189,245.09",2026-09-29 14:23,2026-09-30 03:32,Marcus Lee,Manual input error,Resolved
+EX00643,2026-09-30,F05,FX rate difference,High,"$102,126.74",2026-09-30 11:59,2026-09-30 20:34,Tom Becker,FX rate source difference,Resolved
+EX00644,2026-09-30,F06,FX rate difference,Medium,"$47,412.69",2026-09-30 10:03,2026-09-30 17:12,Marcus Lee,FX rate source difference,Resolved
+EX00645,2026-09-30,F07,Missing trade,Medium,"$46,415.39",2026-09-30 08:44,2026-10-01 21:14,Priya Shah,Manual input error,Resolved
+EX00646,2026-10-01,F02,Missing trade,Low,"$8,670.19",2026-10-01 11:56,2026-10-02 02:29,Grace Okafor,Manual input error,Resolved
+EX00647,2026-10-01,F04,Cash break,Low,"$11,515.64",2026-10-01 15:42,2026-10-02 23:19,Tom Becker,Custodian cash mismatch,Resolved
+EX00648,2026-10-01,F05,Cash break,Low,"$8,609.14",2026-10-01 14:10,2026-10-03 05:40,Tom Becker,Custodian cash mismatch,Resolved
+EX00649,2026-10-01,F06,Stale price,Medium,"$21,997.86",2026-10-01 13:46,2026-10-01 14:34,Marcus Lee,Vendor price feed late,Resolved
+EX00650,2026-10-02,F03,Stale price,Low,"$6,122.44",2026-10-02 11:06,2026-10-02 15:57,Marcus Lee,Vendor price feed late,Resolved
+EX00651,2026-10-02,F05,Stale price,Low,"$10,084.70",2026-10-02 10:49,2026-10-02 14:29,Grace Okafor,Vendor price feed late,Resolved
+EX00652,2026-10-05,F06,Stale price,Low,"$3,319.04",2026-10-05 14:40,,Grace Okafor,Vendor price feed late,Open
+EX00653,2026-10-05,F06,Stale price,Medium,"$24,058.81",2026-10-05 08:22,2026-10-05 15:14,Ana Silva,Vendor price feed late,Resolved
+EX00654,2026-10-05,F08,Cash break,Medium,"$47,248.83",2026-10-05 14:14,2026-10-06 07:04,Ana Silva,Custodian cash mismatch,Resolved
+EX00655,2026-10-07,F08,Stale price,Medium,"$20,753.85",2026-10-07 10:12,2026-10-07 14:18,Priya Shah,Vendor price feed late,Resolved
+EX00656,2026-10-07,F08,Cash break,Low,"$12,426.15",2026-10-07 12:24,2026-10-08 01:35,Grace Okafor,Custodian cash mismatch,Resolved
+EX00657,2026-10-08,F02,Stale price,Medium,"$17,125.52",2026-10-08 15:04,2026-10-08 17:21,Grace Okafor,Vendor price feed late,Resolved
+EX00658,2026-10-08,F03,Cash break,Medium,"$45,533.17",2026-10-08 10:29,2026-10-09 11:22,Ana Silva,Custodian cash mismatch,Resolved
+EX00659,2026-10-08,F07,Missing trade,Low,"$8,937.45",2026-10-08 15:23,,Priya Shah,Manual input error,Open
+EX00660,2026-10-09,F03,FX rate difference,Low,"$5,555.14",2026-10-09 08:23,2026-10-09 20:41,Tom Becker,FX rate source difference,Resolved
+EX00661,2026-10-12,F02,Cash break,Low,"$5,734.41",2026-10-12 09:15,2026-10-13 04:28,Priya Shah,Custodian cash mismatch,Resolved
+EX00662,2026-10-14,F06,Cash break,Low,"$6,664.23",2026-10-14 14:47,2026-10-15 21:21,Priya Shah,Custodian cash mismatch,Resolved
+EX00663,2026-10-14,F07,Missing trade,Low,"$11,341.39",2026-10-14 10:55,2026-10-14 16:34,Priya Shah,Manual input error,Resolved
+EX00664,2026-10-14,F07,Missing trade,Medium,"$63,698.07",2026-10-14 10:51,2026-10-15 06:17,Ana Silva,Manual input error,Resolved
+EX00665,2026-10-15,F01,Stale price,Low,"$11,395.24",2026-10-15 13:50,2026-10-15 15:22,Priya Shah,Vendor price feed late,Resolved
+EX00666,2026-10-15,F03,Missing trade,Low,"$8,170.43",2026-10-15 11:52,2026-10-16 01:06,Marcus Lee,Manual input error,Resolved
+EX00667,2026-10-15,F05,Missing trade,Medium,"$17,913.80",2026-10-15 14:27,2026-10-18 06:14,Ana Silva,Manual input error,Resolved
+EX00668,2026-10-15,F08,Stale price,Medium,"$70,924.42",2026-10-15 15:27,2026-10-15 21:04,Priya Shah,Vendor price feed late,Resolved
+EX00669,2026-10-15,F08,Stale price,Medium,"$34,355.48",2026-10-15 15:51,2026-10-15 18:20,Marcus Lee,Vendor price feed late,Resolved
+EX00670,2026-10-15,F08,Stale price,Low,"$12,077.65",2026-10-15 16:26,2026-10-15 19:30,Priya Shah,Vendor price feed late,Resolved
+EX00671,2026-10-15,F08,Stale price,Medium,"$15,791.12",2026-10-15 11:37,2026-10-15 15:56,Grace Okafor,Vendor price feed late,Resolved
+EX00672,2026-10-16,F08,Stale price,Low,"$12,864.86",2026-10-16 08:14,2026-10-16 12:59,Grace Okafor,Vendor price feed late,Resolved
+EX00673,2026-10-19,F01,Cash break,Low,"$11,769.99",2026-10-19 11:25,2026-10-20 07:58,Grace Okafor,Custodian cash mismatch,Resolved
+EX00674,2026-10-19,F06,Stale price,Low,"$11,750.87",2026-10-19 09:33,2026-10-19 11:16,Grace Okafor,Vendor price feed late,Resolved
+EX00675,2026-10-20,F01,Stale price,Low,"$3,402.41",2026-10-20 12:52,2026-10-20 13:33,Ana Silva,Vendor price feed late,Resolved
+EX00676,2026-10-20,F07,FX rate difference,Medium,"$22,984.48",2026-10-20 11:11,2026-10-20 14:14,Ana Silva,FX rate source difference,Resolved
+EX00677,2026-10-21,F03,Cash break,Low,"$14,023.12",2026-10-21 16:13,2026-10-25 13:21,Grace Okafor,Custodian cash mismatch,Resolved
+EX00678,2026-10-21,F07,Missing trade,Medium,"$55,292.78",2026-10-21 11:17,,Tom Becker,Manual input error,Open
+EX00679,2026-10-22,F08,Stale price,Medium,"$17,975.51",2026-10-22 13:27,2026-10-22 15:29,Grace Okafor,Vendor price feed late,Resolved
+EX00680,2026-10-23,F01,Stale price,Medium,"$18,764.05",2026-10-23 11:46,2026-10-23 12:42,Marcus Lee,Vendor price feed late,Resolved
+EX00681,2026-10-23,F05,FX rate difference,Low,"$5,499.02",2026-10-23 14:13,2026-10-23 21:57,Grace Okafor,FX rate source difference,Resolved
+EX00682,2026-10-26,F03,Cash break,Low,"$12,715.87",2026-10-26 10:53,2026-10-28 23:49,Marcus Lee,Custodian cash mismatch,Resolved
+EX00683,2026-10-26,F07,Corporate action not applied,Low,"$6,633.20",2026-10-26 11:38,2026-10-28 03:15,Ana Silva,Corporate action not booked,Resolved
+EX00684,2026-10-26,F07,Corporate action not applied,Medium,"$31,770.62",2026-10-26 11:39,2026-10-27 03:22,Marcus Lee,Corporate action not booked,Resolved
+EX00685,2026-10-26,F08,Missing trade,Low,"$3,910.46",2026-10-26 14:06,2026-10-26 22:40,Priya Shah,Manual input error,Resolved
+EX00686,2026-10-27,F06,Cash break,Medium,"$28,575.92",2026-10-27 16:24,2026-10-28 16:29,Grace Okafor,Custodian cash mismatch,Resolved
+EX00687,2026-10-27,F07,Stale price,Medium,"$17,523.00",2026-10-27 08:16,2026-10-27 09:45,Marcus Lee,Vendor price feed late,Resolved
+EX00688,2026-10-27,F08,Stale price,Low,"$4,735.25",2026-10-27 12:32,2026-10-27 17:52,Marcus Lee,Vendor price feed late,Resolved
+EX00689,2026-10-29,F03,Missing trade,Low,"$3,802.03",2026-10-29 09:55,2026-10-29 13:43,Grace Okafor,Manual input error,Resolved
+EX00690,2026-10-29,F04,Cash break,Low,"$8,928.11",2026-10-29 09:30,2026-10-30 05:23,Tom Becker,Custodian cash mismatch,Resolved
+EX00691,2026-10-29,F06,Corporate action not applied,Medium,"$34,274.74",2026-10-29 15:04,2026-10-30 02:25,Marcus Lee,Corporate action not booked,Resolved
+EX00692,2026-10-29,F06,FX rate difference,Medium,"$55,315.92",2026-10-29 13:31,2026-10-31 00:54,Grace Okafor,FX rate source difference,Resolved
+EX00693,2026-10-29,F07,Stale price,Medium,"$64,080.39",2026-10-29 13:59,2026-10-29 18:14,Priya Shah,Vendor price feed late,Resolved
+EX00694,2026-10-30,F07,Cash break,Low,"$12,148.68",2026-10-30 14:22,2026-11-01 02:28,Grace Okafor,Custodian cash mismatch,Resolved
+EX00695,2026-11-02,F02,Cash break,Low,"$13,086.44",2026-11-02 16:13,2026-11-02 21:08,Grace Okafor,Custodian cash mismatch,Resolved
+EX00696,2026-11-02,F03,Missing trade,Low,"$7,618.21",2026-11-02 14:50,2026-11-02 20:48,Grace Okafor,Manual input error,Resolved
+EX00697,2026-11-02,F03,Stale price,Low,"$7,896.49",2026-11-02 12:14,2026-11-02 14:36,,Vendor price feed late,Resolved
+EX00698,2026-11-02,F05,Missing trade,Medium,"$40,301.47",2026-11-02 09:19,2026-11-02 13:16,Priya Shah,Manual input error,Resolved
+EX00699,2026-11-02,F08,Cash break,Low,"$14,030.89",2026-11-02 13:06,2026-11-02 16:10,Marcus Lee,Custodian cash mismatch,Resolved
+EX00700,2026-11-03,F03,Corporate action not applied,Medium,"$27,842.09",2026-11-03 10:07,2026-11-04 12:22,Priya Shah,Corporate action not booked,Resolved
+EX00701,2026-11-03,F05,Cash break,Medium,"$41,171.07",2026-11-03 10:51,2026-11-04 06:01,Grace Okafor,Custodian cash mismatch,Resolved
+EX00702,2026-11-03,F06,Stale price,Low,"$3,981.67",2026-11-03 13:25,2026-11-03 19:22,Grace Okafor,Vendor price feed late,Resolved
+EX00703,2026-11-03,F07,Missing trade,Low,"$7,094.84",2026-11-03 11:40,2026-11-04 01:42,Grace Okafor,Manual input error,Resolved
+EX00704,2026-11-03,F07,Corporate action not applied,Medium,"$56,336.33",2026-11-03 13:26,2026-11-04 06:34,Ana Silva,Corporate action not booked,Resolved
+EX00705,2026-11-04,F05,FX rate difference,Medium,"$32,111.07",2026-11-04 13:58,2026-11-04 19:53,Tom Becker,FX rate source difference,Resolved
+EX00706,2026-11-04,F08,Missing trade,Low,"$11,135.54",2026-11-04 09:28,2026-11-04 18:38,Grace Okafor,Manual input error,Resolved
+EX00707,2026-11-04,F08,FX rate difference,Medium,"$15,155.10",2026-11-04 09:42,2026-11-04 14:14,Priya Shah,FX rate source difference,Resolved
+EX00708,2026-11-05,F02,Stale price,Low,"$8,823.19",2026-11-05 12:44,2026-11-05 14:02,Priya Shah,Vendor price feed late,Resolved
+EX00709,2026-11-05,F07,Cash break,Low,"$11,477.90",2026-11-05 09:48,2026-11-06 17:19,Ana Silva,Custodian cash mismatch,Resolved
+EX00710,2026-11-05,F08,Cash break,Low,"$4,921.73",2026-11-05 09:43,2026-11-06 11:58,Grace Okafor,Custodian cash mismatch,Resolved
+EX00711,2026-11-06,F03,Stale price,Medium,"$46,499.29",2026-11-06 08:58,2026-11-06 13:12,Grace Okafor,Vendor price feed late,Resolved
+EX00712,2026-11-06,F06,Corporate action not applied,High,"$310,964.03",2026-11-06 12:18,2026-11-08 00:33,Ana Silva,Corporate action not booked,Resolved
+EX00713,2026-11-06,F08,Stale price,Low,"$5,767.09",2026-11-06 13:51,2026-11-06 21:54,Priya Shah,Vendor price feed late,Resolved
+EX00714,2026-11-06,F08,Stale price,Low,"$8,574.97",2026-11-06 12:10,2026-11-06 15:25,Marcus Lee,Vendor price feed late,Resolved
+EX00715,2026-11-06,F08,Cash break,Medium,"$39,976.19",2026-11-06 14:09,2026-11-07 18:35,Priya Shah,Custodian cash mismatch,Resolved
+EX00716,2026-11-09,F04,Missing trade,Low,"$10,610.97",2026-11-09 16:06,2026-11-09 18:18,Tom Becker,Manual input error,Resolved
+EX00717,2026-11-09,F05,Stale price,Medium,"$26,005.64",2026-11-09 08:23,2026-11-09 12:11,Ana Silva,Vendor price feed late,Resolved
+EX00718,2026-11-09,F06,Missing trade,Low,"$11,651.98",2026-11-09 14:14,2026-11-09 17:15,Marcus Lee,Manual input error,Resolved
+EX00719,2026-11-09,F07,FX rate difference,Medium,"$41,404.19",2026-11-09 10:13,2026-11-09 13:44,Marcus Lee,FX rate source difference,Resolved
+EX00720,2026-11-10,F05,Cash break,Low,"$6,450.74",2026-11-10 15:27,2026-11-11 12:50,Grace Okafor,Custodian cash mismatch,Resolved
+EX00721,2026-11-10,F07,Missing trade,Medium,"$15,134.58",2026-11-10 09:15,2026-11-11 00:17,Priya Shah,Manual input error,Resolved
+EX00722,2026-11-10,F08,Stale price,Medium,"$31,257.95",2026-11-10 10:35,2026-11-10 16:18,Ana Silva,Vendor price feed late,Resolved
+EX00723,2026-11-11,F03,Stale price,Low,"$10,608.06",2026-11-11 12:21,2026-11-11 14:20,Marcus Lee,Vendor price feed late,Resolved
+EX00724,2026-11-11,F08,Missing trade,Medium,"$29,755.23",2026-11-11 15:35,2026-11-11 17:45,Tom Becker,Manual input error,Resolved
+EX00725,2026-11-12,F02,Cash break,High,"$119,402.67",2026-11-12 14:08,2026-11-14 05:17,Priya Shah,Custodian cash mismatch,Resolved
+EX00726,2026-11-12,F06,FX rate difference,Medium,"$48,233.49",2026-11-12 09:57,2026-11-12 14:02,Grace Okafor,FX rate source difference,Resolved
+EX00727,2026-11-12,F07,Missing trade,Low,"$3,767.72",2026-11-12 12:53,2026-11-12 22:03,Marcus Lee,Manual input error,Resolved
+EX00728,2026-11-12,F08,Cash break,Medium,"$16,134.75",2026-11-12 11:40,2026-11-16 21:48,Tom Becker,Custodian cash mismatch,Resolved
+EX00729,2026-11-13,F01,Missing trade,Low,"$13,635.85",2026-11-13 09:30,,Priya Shah,Manual input error,Open
+EX00730,2026-11-13,F01,Missing trade,Medium,"$66,293.32",2026-11-13 12:21,2026-11-13 21:01,Grace Okafor,Manual input error,Resolved
+EX00731,2026-11-13,F02,Stale price,Medium,"$18,268.05",2026-11-13 10:16,,Grace Okafor,Vendor price feed late,Open
+EX00732,2026-11-13,F02,Stale price,Medium,"$44,742.41",2026-11-13 09:21,2026-11-13 15:31,Priya Shah,Vendor price feed late,Resolved
+EX00733,2026-11-16,F02,Corporate action not applied,High,"$82,263.36",2026-11-16 15:14,2026-11-18 05:10,Marcus Lee,Corporate action not booked,Resolved
+EX00734,2026-11-16,F06,Cash break,Low,"$11,379.37",2026-11-16 09:42,2026-11-18 18:12,Marcus Lee,Custodian cash mismatch,Resolved
+EX00735,2026-11-16,F07,Missing trade,Medium,"$64,413.36",2026-11-16 10:14,2026-11-19 09:54,Priya Shah,Manual input error,Resolved
+EX00736,2026-11-17,F01,Corporate action not applied,Medium,"$34,814.11",2026-11-17 13:20,2026-11-17 17:03,Marcus Lee,Corporate action not booked,Resolved
+EX00737,2026-11-17,F02,Cash break,Low,"$8,565.56",2026-11-17 16:24,2026-11-19 12:34,Grace Okafor,Custodian cash mismatch,Resolved
+EX00738,2026-11-17,F04,Corporate action not applied,Low,"$8,344.81",2026-11-17 15:30,2026-11-18 13:29,Marcus Lee,Corporate action not booked,Resolved
+EX00739,2026-11-17,F04,Missing trade,Medium,"$52,413.26",2026-11-17 14:51,2026-11-19 20:25,Priya Shah,Manual input error,Resolved
+EX00740,2026-11-17,F08,Cash break,Low,"$7,546.79",2026-11-17 15:34,2026-11-18 07:00,Marcus Lee,Custodian cash mismatch,Resolved
+EX00741,2026-11-18,F01,Missing trade,Medium,"$22,702.47",2026-11-18 09:53,2026-11-18 14:20,Marcus Lee,Manual input error,Resolved
+EX00742,2026-11-18,F05,Cash break,Low,"$1,436.58",2026-11-18 10:22,2026-11-21 10:15,Ana Silva,Custodian cash mismatch,Resolved
+EX00743,2026-11-18,F08,Cash break,Low,"$10,911.79",2026-11-18 12:12,2026-11-19 09:45,Ana Silva,Custodian cash mismatch,Resolved
+EX00744,2026-11-18,F08,Stale price,Low,"$14,417.86",2026-11-18 15:16,2026-11-18 17:23,Priya Shah,Vendor price feed late,Resolved
+EX00745,2026-11-19,F01,Missing trade,Low,"$11,585.22",2026-11-19 13:18,2026-11-19 17:05,Marcus Lee,Manual input error,Resolved
+EX00746,2026-11-19,F07,Missing trade,Medium,"$27,088.35",2026-11-19 12:36,2026-11-20 13:18,Ana Silva,Manual input error,Resolved
+EX00747,2026-11-19,F08,Cash break,Medium,"$66,389.62",2026-11-19 14:44,2026-11-22 13:31,Marcus Lee,Custodian cash mismatch,Resolved
+EX00748,2026-11-20,F07,Stale price,Medium,"$34,904.68",2026-11-20 14:36,2026-11-20 16:50,Priya Shah,Vendor price feed late,Resolved
+EX00749,2026-11-20,F08,Stale price,Low,"$8,145.31",2026-11-20 08:22,2026-11-20 16:18,Tom Becker,Vendor price feed late,Resolved
+EX00750,2026-11-20,F08,Cash break,Medium,"$36,284.91",2026-11-20 15:04,2026-11-23 14:39,Marcus Lee,Custodian cash mismatch,Resolved
+EX00751,2026-11-23,F04,Corporate action not applied,Low,"$4,925.44",2026-11-23 11:21,2026-11-23 23:27,Marcus Lee,Corporate action not booked,Resolved
+EX00752,2026-11-23,F08,Cash break,Low,"$5,046.99",2026-11-23 14:06,2026-11-24 13:21,Marcus Lee,Custodian cash mismatch,Resolved
+EX00753,2026-11-24,F06,Cash break,Low,"$9,528.55",2026-11-24 09:20,2026-11-25 04:52,Grace Okafor,Custodian cash mismatch,Resolved
+EX00754,2026-11-24,F07,FX rate difference,Low,"$11,791.51",2026-11-24 11:36,2026-11-24 19:23,Marcus Lee,FX rate source difference,Resolved
+EX00755,2026-11-24,F07,Corporate action not applied,Medium,"$27,332.01",2026-11-24 08:53,2026-11-25 05:12,Ana Silva,Corporate action not booked,Resolved
+EX00756,2026-11-25,F01,FX rate difference,Medium,"$59,320.68",2026-11-25 12:09,2026-11-25 19:10,Priya Shah,FX rate source difference,Resolved
+EX00757,2026-11-25,F03,Missing trade,Low,"$13,606.49",2026-11-25 12:11,2026-11-25 13:13,Marcus Lee,Manual input error,Resolved
+EX00758,2026-11-25,F07,Corporate action not applied,Medium,"$40,307.97",2026-11-25 13:06,2026-11-26 07:01,Ana Silva,Corporate action not booked,Resolved
+EX00759,2026-11-25,F07,FX rate difference,Low,"$3,758.15",2026-11-25 16:27,2026-11-25 17:56,Marcus Lee,FX rate source difference,Resolved
+EX00760,2026-11-25,F07,Corporate action not applied,High,"$267,106.14",2026-11-25 09:59,2026-11-25 18:22,Priya Shah,Corporate action not booked,Resolved
+EX00761,2026-11-25,F07,Stale price,Medium,"$27,986.62",2026-11-25 15:41,2026-11-25 16:49,Marcus Lee,Vendor price feed late,Resolved
+EX00762,2026-11-27,F07,Missing trade,Low,"$9,684.02",2026-11-27 15:58,2026-11-27 19:33,Marcus Lee,Manual input error,Resolved
+EX00763,2026-11-27,F08,Cash break,Low,"$3,710.54",2026-11-27 10:44,2026-11-28 03:00,Priya Shah,Custodian cash mismatch,Resolved
+EX00764,2026-11-30,F01,Cash break,Low,"$13,565.66",2026-11-30 16:03,,Priya Shah,Custodian cash mismatch,Open
+EX00765,2026-11-30,F05,Missing trade,Low,"$3,817.36",2026-11-30 16:23,,Marcus Lee,Manual input error,Open
+EX00766,2026-11-30,F07,Corporate action not applied,High,"$116,165.68",2026-11-30 13:33,,Tom Becker,Corporate action not booked,Open
+EX00767,2026-11-30,F07,Missing trade,Low,"$12,988.68",2026-11-30 14:43,,Ana Silva,Manual input error,Open

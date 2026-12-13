@@ -1,0 +1,61 @@
+CA_ID,FundID,Security,ActionType,Terms,EffectiveDate,BookedDate
+CA030,F01,Kestrel Software,Stock split,10-for-1,2026-01-15,2026-01-14
+CA030,F02,Kestrel Software,Stock split,10-for-1,2026-01-15,2026-01-13
+CA005,F05,Tundra Foods,Reverse split,1-for-10,2026-01-28,2026-01-26
+CA005,F04,Tundra Foods,Reverse split,1-for-10,2026-01-28,2026-01-26
+CA012,F06,Bayfront Bank,Cash dividend,$0.40 per share,2026-02-04,2026-02-03
+CA012,F04,Bayfront Bank,Cash dividend,$0.40 per share,2026-02-04,2026-02-02
+CA012,F01,Bayfront Bank,Cash dividend,$0.40 per share,2026-02-04,2026-02-05
+CA011,F07,Polaris Energy,Stock split,2-for-1,2026-03-02,2026-03-01
+CA016,F01,Aurora Pharma,Cash dividend,$0.52 per share,2026-03-11,2026-03-10
+CA021,F02,Prairie Grain,Stock split,3-for-1,2026-04-17,2026-04-15
+CA020,F07,Tundra Foods,Cash dividend,$0.75 per share,2026-04-21,2026-04-19
+CA018,F02,Cedar Rail,Merger,1.35 new shares per share,2026-04-27,2026-04-27
+CA018,F08,Cedar Rail,Merger,1.35 new shares per share,2026-04-27,2026-04-29
+CA018,F06,Cedar Rail,Merger,1.35 new shares per share,2026-04-27,2026-04-26
+CA019,F07,Aurora Pharma,Merger,1.35 new shares per share,2026-04-27,2026-04-26
+CA034,F05,Borealis Mining,Stock split,3-for-1,2026-05-13,2026-05-11
+CA006,F05,Bayfront Bank,Cash dividend,$1.10 per share,2026-05-18,2026-05-17
+CA006,F07,Bayfront Bank,Cash dividend,$1.10 per share,2026-05-18,2026-05-17
+CA025,F04,Ridgeway Utilities,Stock split,3-for-1,2026-05-25,2026-05-26
+CA029,F02,Tundra Foods,Stock split,10-for-1,2026-05-26,2026-05-26
+CA017,F05,Glacier Insurance,Stock split,3-for-1,2026-06-01,2026-05-31
+CA009,F07,Ridgeway Utilities,Cash dividend,$0.40 per share,2026-06-25,2026-06-23
+CA022,F07,Glacier Insurance,Reverse split,1-for-10,2026-06-26,2026-06-25
+CA022,F02,Glacier Insurance,Reverse split,1-for-10,2026-06-26,2026-06-24
+CA032,F06,Borealis Mining,Stock split,10-for-1,2026-06-30,2026-06-28
+CA032,F08,Borealis Mining,Stock split,10-for-1,2026-06-30,2026-06-29
+CA032,F07,Borealis Mining,Stock split,10-for-1,2026-06-30,2026-06-29
+CA023,F07,Prairie Grain,Cash dividend,$1.10 per share,2026-07-10,2026-07-13
+CA001,F02,Falcon Aerospace,Stock split,3-for-1,2026-07-14,2026-07-15
+CA001,F05,Falcon Aerospace,Stock split,3-for-1,2026-07-14,2026-07-12
+CA001,F04,Falcon Aerospace,Stock split,3-for-1,2026-07-14,2026-07-12
+CA024,F05,Summit Telecom,Cash dividend,$0.52 per share,2026-07-31,2026-08-03
+CA010,F02,Glacier Insurance,Cash dividend,$0.52 per share,2026-08-06,2026-08-06
+CA010,F07,Glacier Insurance,Cash dividend,$0.52 per share,2026-08-06,2026-08-08
+CA013,F05,Aurora Pharma,Stock split,3-for-1,2026-08-06,2026-08-04
+CA013,F02,Aurora Pharma,Stock split,3-for-1,2026-08-06,2026-08-06
+CA033,F02,Glacier Insurance,Stock split,2-for-1,2026-08-10,2026-08-10
+CA033,F03,Glacier Insurance,Stock split,2-for-1,2026-08-10,2026-08-09
+CA027,F01,Falcon Aerospace,Stock split,10-for-1,2026-08-18,2026-08-20
+CA027,F03,Falcon Aerospace,Stock split,10-for-1,2026-08-18,2026-08-16
+CA002,F05,Cedar Rail,Cash dividend,$0.40 per share,2026-08-20,2026-08-19
+CA003,F02,Tundra Foods,Stock split,10-for-1,2026-09-08,2026-09-07
+CA003,F01,Tundra Foods,Stock split,10-for-1,2026-09-08,2026-09-08
+CA015,F08,Falcon Aerospace,Cash dividend,$1.10 per share,2026-09-08,2026-09-08
+CA031,F08,Summit Telecom,Stock split,10-for-1,2026-09-14,2026-09-14
+CA004,F08,Aurora Pharma,Cash dividend,$0.52 per share,2026-09-24,2026-09-22
+CA004,F07,Aurora Pharma,Cash dividend,$0.52 per share,2026-09-24,2026-09-26
+CA004,F01,Aurora Pharma,Cash dividend,$0.52 per share,2026-09-24,2026-09-26
+CA026,F03,Polaris Energy,Cash dividend,$0.25 per share,2026-09-25,2026-09-28
+CA026,F08,Polaris Energy,Cash dividend,$0.25 per share,2026-09-25,2026-09-23
+CA026,F05,Polaris Energy,Cash dividend,$0.25 per share,2026-09-25,2026-09-24
+CA028,F05,Summit Telecom,Merger,1.35 new shares per share,2026-09-25,2026-09-25
+CA028,F03,Summit Telecom,Merger,1.35 new shares per share,2026-09-25,2026-09-25
+CA028,F01,Summit Telecom,Merger,1.35 new shares per share,2026-09-25,2026-09-24
+CA014,F05,Kestrel Software,Cash dividend,$1.10 per share,2026-10-14,2026-10-14
+CA014,F02,Kestrel Software,Cash dividend,$1.10 per share,2026-10-14,2026-10-16
+CA014,F07,Kestrel Software,Cash dividend,$1.10 per share,2026-10-14,2026-10-14
+CA008,F04,Tundra Foods,Reverse split,1-for-10,2026-11-18,2026-11-17
+CA008,F08,Tundra Foods,Reverse split,1-for-10,2026-11-18,2026-11-16
+CA007,F02,Ridgeway Utilities,Cash dividend,$0.75 per share,2026-11-26,2026-11-29
