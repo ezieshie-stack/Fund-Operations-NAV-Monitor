@@ -5,8 +5,9 @@ time, is it correct, and where are the exceptions coming from? Practice project 
 
 ![NAV Oversight page](docs/nav-oversight.png)
 
-**Report file:** [Fund_Ops_Monitor.pbix](Fund_Ops_Monitor.pbix). Open it in Power BI Desktop (free). There is no
-online version.
+**Report:** [PDF of all three pages](Fund_Ops_Monitor.pdf) · [Power BI file](Fund_Ops_Monitor.pbix). The file opens in
+Power BI Desktop (free) with the data already loaded. To refresh it, set the `DataFolder` parameter (Transform data,
+Manage Parameters) to the folder holding the four CSV files from [data/](data/). There is no online version.
 
 | Funds | Daily NAV rows | Exceptions | Corporate actions | Period |
 |---|---|---|---|---|
