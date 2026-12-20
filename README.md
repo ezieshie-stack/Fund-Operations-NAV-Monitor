@@ -31,7 +31,9 @@ splits. A manager needs to see in one place where things are slipping and which 
    tables: daily NAV, exceptions, corporate actions. 6 one-to-many relationships, single direction.
 3. **Wrote the measures in DAX.** NAV is a balance, so it can't be added up across days. Latest NAV uses CALCULATE
    with LASTNONBLANK to take the last day in whatever period is shown. A NAV break is flagged when the published unit
-   price differs from NAV divided by units by more than 1 basis point.
+   price differs from NAV divided by units by more than 1 basis point. The aged-exception measure counts open items
+   more than 2 days old at a fixed snapshot date of 30 November 2026, the last day of the data, because the report is
+   a point-in-time snapshot.
 4. **Built three pages.**
    - **NAV Oversight:** headline cards, month-end NAV by fund type, breaks by fund, and a fund table with ranking,
      data bars and red, amber and green on-time colours.
@@ -82,9 +84,11 @@ all three pages.
 **Model:** Funds and Date (dimensions); NAV, Exceptions and CorporateActions (facts). Calculated columns: Calc NAVPU,
 Break Flag, Published Late.
 
-**Measures (18):** NAV Rows, Total NAV, Latest NAV, Latest NAVPU, NAV MoM %, NAV Breaks, On-Time %, On-Time Colour,
+**Measures (19):** NAV Rows, Total NAV, Latest NAV, Latest NAVPU, NAV MoM %, NAV Breaks, On-Time %, On-Time Colour,
 Exceptions, Open Exceptions, Aged Open (over 2 days), Exceptions YTD, Total Impact, Avg Hours to Resolve,
-% of Exceptions, High Severity %, CA Booked On Time, Fund Rank by Exceptions.
+% of Exceptions, High Severity %, CA Booked On Time %, Fund Rank by Exceptions, and Latest NAV ($), a display measure.
+Four of these are in the model but not shown on a report page: NAV MoM %, Exceptions YTD, High Severity % and
+CA Booked On Time %. The 78.3% corporate actions figure comes from the last of them.
 
 ```DAX
 Latest NAV =
